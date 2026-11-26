@@ -1,0 +1,3706 @@
+html
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>د. أشرف شنيف | مستشار استراتيجي وتسويقي واستثماري — اقتصاديات الطيران</title>
+  <meta name="description" content="د. أشرف شنيف — دكتوراه في إدارة الأعمال، مدير عام التسويق والاستثمار في الهيئة العامة للطيران المدني والأرصاد، ومستشار استراتيجي في تطوير الأعمال واقتصاديات الطيران." />
+
+  <!-- Google Fonts: Cairo (Arabic), Barlow Condensed + Plus Jakarta Sans + Playfair Display (English) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Cairo:wght@400;600;700;800&family=Playfair+Display:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+
+  <style>
+    /* ==========================================================================
+       DR. ASHRAF SHENAIF — EXECUTIVE PORTFOLIO STYLESHEET
+       Architecture: Finace-Inspired Corporate Authority + Warm Luxury Palette
+       Standards: RTL-First (Arabic Default) + Instant LTR (English) Toggle
+       ========================================================================== */
+
+    :root {
+      /* Core Brand Palette */
+      --bg-dark: #141311;
+      --bg-dark-elevated: #1c1a17;
+      --bg-dark-card: #221f1b;
+      --bg-dark-glass: rgba(24, 22, 19, 0.84);
+
+      --bg-cream: #f4efea;
+      --bg-cream-soft: #eae2d9;
+      --bg-card: #fdfcfb;
+
+      --gold: #d4a359;
+      --gold-light: #e5be7e;
+      --gold-dark: #b08037;
+      --gold-tint: rgba(212, 163, 89, 0.14);
+      --gold-glow: rgba(212, 163, 89, 0.28);
+
+      /* Typography Colors */
+      --text-on-dark: #f7f4ef;
+      --text-muted-dark: #b5aea3;
+      --text-on-light: #1a1815;
+      --text-muted-light: #5c564d;
+
+      /* Borders & Dividers */
+      --border-dark: rgba(212, 163, 89, 0.22);
+      --border-dark-subtle: rgba(255, 255, 255, 0.08);
+      --border-light: rgba(26, 24, 21, 0.1);
+
+      /* Fonts (Arabic Default) */
+      --font-body: "Cairo", system-ui, -apple-system, sans-serif;
+      --font-display: "Cairo", system-ui, -apple-system, sans-serif;
+      --font-serif: "Playfair Display", Georgia, serif;
+
+      /* Spacing & Radii */
+      --radius-sm: 8px;
+      --radius-md: 14px;
+      --radius-lg: 22px;
+      --radius-xl: 30px;
+      --radius-pill: 999px;
+
+      --shadow-sm: 0 6px 20px rgba(20, 19, 17, 0.06);
+      --shadow-md: 0 14px 36px rgba(20, 19, 17, 0.12);
+      --shadow-lg: 0 24px 60px rgba(0, 0, 0, 0.35);
+
+      --container-max: 1240px;
+      --header-height: 78px;
+      --transition: 0.32s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    html[lang="en"] {
+      --font-body: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+      --font-display: "Barlow Condensed", "Plus Jakarta Sans", sans-serif;
+    }
+
+    /* Reset & Base */
+    *,
+    *::before,
+    *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      font-size: 16px;
+      -webkit-text-size-adjust: 100%;
+    }
+
+    body {
+      font-family: var(--font-body);
+      background-color: var(--bg-dark);
+      color: var(--text-on-dark);
+      line-height: 1.7;
+      overflow-x: hidden;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    img {
+      display: block;
+      max-width: 100%;
+      height: auto;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+      transition: color var(--transition), background-color var(--transition), border-color var(--transition), transform var(--transition);
+    }
+
+    button {
+      font-family: inherit;
+      cursor: pointer;
+      border: none;
+      background: none;
+      color: inherit;
+    }
+
+    ul,
+    ol {
+      list-style: none;
+    }
+
+    :focus-visible {
+      outline: 2px solid var(--gold);
+      outline-offset: 3px;
+    }
+
+    /* Scroll Progress Bar */
+    .scroll-progress {
+      position: fixed;
+      top: 0;
+      inset-inline-start: 0;
+      width: 0%;
+      height: 3px;
+      background: linear-gradient(90deg, var(--gold-dark), var(--gold-light));
+      z-index: 1100;
+      transition: width 0.1s linear;
+    }
+
+    .container {
+      width: min(100% - 2.5rem, var(--container-max));
+      margin-inline: auto;
+    }
+
+    .dir-arrow {
+      display: inline-block;
+      transition: transform var(--transition);
+    }
+
+    html[dir="ltr"] .dir-arrow {
+      transform: scaleX(-1);
+    }
+
+    /* Typography & Section Headers */
+    h1, h2, h3, h4 {
+      font-family: var(--font-display);
+      line-height: 1.2;
+      font-weight: 700;
+    }
+
+    html[lang="en"] h1,
+    html[lang="en"] h2 {
+      letter-spacing: 0.015em;
+    }
+
+    .section-eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.6rem;
+      font-size: 0.85rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--gold);
+      margin-bottom: 0.85rem;
+    }
+
+    .section-eyebrow::before {
+      content: "";
+      width: 24px;
+      height: 2px;
+      background-color: var(--gold);
+      border-radius: 2px;
+    }
+
+    .section-cream .section-eyebrow {
+      color: var(--gold-dark);
+    }
+
+    .section-cream .section-eyebrow::before {
+      background-color: var(--gold-dark);
+    }
+
+    .section-header {
+      max-width: 740px;
+      margin-bottom: 3rem;
+    }
+
+    .section-header.centered {
+      margin-inline: auto;
+      text-align: center;
+    }
+
+    .section-header.centered .section-eyebrow {
+      justify-content: center;
+    }
+
+    .section-title {
+      font-size: clamp(1.9rem, 3.6vw, 2.85rem);
+      margin-bottom: 0.9rem;
+    }
+
+    .section-subtitle {
+      font-size: 1.04rem;
+      opacity: 0.86;
+    }
+
+    .section-dark {
+      background-color: var(--bg-dark);
+      color: var(--text-on-dark);
+      padding: 5.5rem 0;
+      position: relative;
+    }
+
+    .section-cream {
+      background-color: var(--bg-cream);
+      color: var(--text-on-light);
+      padding: 5.5rem 0;
+      position: relative;
+    }
+
+    /* Buttons */
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.6rem;
+      padding: 0.85rem 1.65rem;
+      border-radius: var(--radius-sm);
+      font-size: 0.96rem;
+      font-weight: 700;
+      transition: all var(--transition);
+      white-space: nowrap;
+    }
+
+    .btn-gold {
+      background: linear-gradient(135deg, var(--gold), var(--gold-dark));
+      color: #141311;
+      box-shadow: 0 8px 24px rgba(212, 163, 89, 0.25);
+    }
+
+    .btn-gold:hover {
+      background: linear-gradient(135deg, var(--gold-light), var(--gold));
+      transform: translateY(-2px);
+      box-shadow: 0 12px 28px rgba(212, 163, 89, 0.35);
+    }
+
+    .btn-outline-light {
+      border: 1.5px solid rgba(247, 244, 239, 0.35);
+      color: var(--text-on-dark);
+      background: rgba(255, 255, 255, 0.03);
+    }
+
+    .btn-outline-light:hover {
+      border-color: var(--gold);
+      color: var(--gold-light);
+      background: var(--gold-tint);
+      transform: translateY(-2px);
+    }
+
+    .btn-sm {
+      padding: 0.55rem 1.15rem;
+      font-size: 0.87rem;
+    }
+
+    /* Header & Desktop Navigation */
+    .site-header {
+      position: fixed;
+      top: 0;
+      inset-inline: 0;
+      height: var(--header-height);
+      z-index: 1000;
+      background: rgba(20, 19, 17, 0.72);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+      transition: background var(--transition), box-shadow var(--transition), border-color var(--transition);
+    }
+
+    .site-header.scrolled {
+      background: rgba(20, 19, 17, 0.94);
+      border-bottom-color: var(--border-dark);
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.32);
+    }
+
+    .header-inner {
+      height: 100%;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1.5rem;
+    }
+
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.75rem;
+      flex-shrink: 0;
+    }
+
+    .brand-monogram {
+      width: 42px;
+      height: 42px;
+      border-radius: 10px;
+      background: linear-gradient(135deg, var(--gold), var(--gold-dark));
+      color: #141311;
+      font-family: var(--font-serif);
+      font-weight: 700;
+      font-size: 1.1rem;
+      display: grid;
+      place-items: center;
+      letter-spacing: 0.04em;
+      box-shadow: 0 4px 14px rgba(212, 163, 89, 0.25);
+    }
+
+    .brand-text {
+      display: flex;
+      flex-direction: column;
+      line-height: 1.2;
+    }
+
+    .brand-name {
+      font-weight: 800;
+      font-size: 1.02rem;
+      color: var(--text-on-dark);
+    }
+
+    .brand-role {
+      font-size: 0.74rem;
+      color: var(--gold);
+      font-weight: 600;
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 1.65rem;
+    }
+
+    .nav-link {
+      font-size: 0.94rem;
+      font-weight: 600;
+      color: var(--text-muted-dark);
+      position: relative;
+      padding-block: 0.35rem;
+    }
+
+    .nav-link::after {
+      content: "";
+      position: absolute;
+      bottom: 0;
+      inset-inline-start: 0;
+      width: 0%;
+      height: 2px;
+      background-color: var(--gold);
+      transition: width var(--transition);
+    }
+
+    .nav-link:hover,
+    .nav-link.active {
+      color: var(--text-on-dark);
+    }
+
+    .nav-link:hover::after,
+    .nav-link.active::after {
+      width: 100%;
+    }
+
+    .nav-actions {
+      display: flex;
+      align-items: center;
+      gap: 0.75rem;
+      flex-shrink: 0;
+    }
+
+    .lang-toggle {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.45rem;
+      padding: 0.48rem 0.9rem;
+      border-radius: var(--radius-sm);
+      border: 1px solid var(--border-dark);
+      background: rgba(255, 255, 255, 0.04);
+      color: var(--gold-light);
+      font-size: 0.85rem;
+      font-weight: 700;
+      transition: all var(--transition);
+    }
+
+    .lang-toggle:hover {
+      background: var(--gold-tint);
+      border-color: var(--gold);
+    }
+
+    /* ==========================================================================
+       HERO SECTION (FINACE AUTHORITY + 4:5 PORTRAIT + 3 PILLARS + KPI STRIP)
+       ========================================================================== */
+    .hero-wrapper {
+      background-color: var(--bg-dark);
+    }
+
+    .hero {
+      position: relative;
+      min-height: calc(100vh - 110px);
+      padding-top: calc(var(--header-height) + 3rem);
+      padding-bottom: 3.25rem;
+      background-color: var(--bg-dark);
+      color: var(--text-on-dark);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      overflow: hidden;
+    }
+
+    .hero-bg {
+      position: absolute;
+      inset: 0;
+      background-size: cover;
+      background-position: center;
+      opacity: 0.28;
+      transform: scale(1.03);
+      z-index: 0;
+    }
+
+    .hero-overlay {
+      position: absolute;
+      inset: 0;
+      z-index: 1;
+      background: linear-gradient(
+        to left,
+        rgba(20, 19, 17, 0.96) 24%,
+        rgba(20, 19, 17, 0.84) 62%,
+        rgba(20, 19, 17, 0.66) 100%
+      );
+    }
+
+    html[dir="ltr"] .hero-overlay {
+      background: linear-gradient(
+        to right,
+        rgba(20, 19, 17, 0.96) 24%,
+        rgba(20, 19, 17, 0.84) 62%,
+        rgba(20, 19, 17, 0.66) 100%
+      );
+    }
+
+    .hero-inner {
+      position: relative;
+      z-index: 2;
+      display: flex;
+      flex-direction: column;
+      gap: 3rem;
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1.25fr 0.85fr;
+      align-items: center;
+      gap: 3.5rem;
+    }
+
+    .hero-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.6rem;
+      padding: 0.42rem 1rem;
+      border-radius: var(--radius-pill);
+      background: var(--gold-tint);
+      border: 1px solid var(--border-dark);
+      color: var(--gold-light);
+      font-size: 0.84rem;
+      font-weight: 700;
+      margin-bottom: 1.3rem;
+    }
+
+    .hero-badge-dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: var(--gold);
+      box-shadow: 0 0 10px var(--gold);
+    }
+
+    .hero-title {
+      font-size: clamp(2.2rem, 4.3vw, 3.55rem);
+      font-weight: 800;
+      line-height: 1.18;
+      margin-bottom: 1.15rem;
+    }
+
+    .hero-title .accent {
+      color: var(--gold);
+    }
+
+    .hero-subtitle {
+      font-size: 1.07rem;
+      color: var(--text-muted-dark);
+      max-width: 620px;
+      margin-bottom: 1.65rem;
+      line-height: 1.8;
+    }
+
+    .hero-meta-strip {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 1.35rem;
+      margin-bottom: 1.95rem;
+      font-size: 0.9rem;
+    }
+
+    .hero-meta-item {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      color: var(--text-muted-dark);
+    }
+
+    .hero-meta-item svg {
+      color: var(--gold);
+      flex-shrink: 0;
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 1rem;
+    }
+
+    /* 4:5 Portrait Frame + Floating Glass Badge */
+    .hero-portrait-column {
+      position: relative;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+
+    .hero-portrait-wrap {
+      position: relative;
+      width: 100%;
+      max-width: 375px;
+      aspect-ratio: 4 / 5;
+      border-radius: var(--radius-lg);
+      overflow: hidden;
+      border: 1.5px solid rgba(212, 163, 89, 0.45);
+      background: linear-gradient(160deg, #25221d, #141311);
+      box-shadow: var(--shadow-lg), 0 0 0 8px rgba(212, 163, 89, 0.06);
+    }
+
+    .hero-portrait-img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: top center;
+      transition: transform 0.6s ease;
+    }
+
+    .hero-portrait-img[src=""] {
+      display: none;
+    }
+
+    .hero-portrait-wrap:hover .hero-portrait-img {
+      transform: scale(1.03);
+    }
+
+    .hero-portrait-placeholder {
+      position: absolute;
+      inset: 0;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 0.85rem;
+      background: radial-gradient(circle at top, #2c2720 0%, #161411 78%);
+      color: var(--gold);
+      padding: 2rem;
+      text-align: center;
+    }
+
+    .hero-portrait-placeholder.is-hidden {
+      display: none;
+    }
+
+    .placeholder-monogram {
+      width: 92px;
+      height: 92px;
+      border-radius: 50%;
+      border: 2px solid var(--gold);
+      display: grid;
+      place-items: center;
+      font-family: var(--font-serif);
+      font-size: 2.05rem;
+      font-weight: 700;
+      background: var(--gold-tint);
+      box-shadow: 0 0 28px rgba(212, 163, 89, 0.18);
+    }
+
+    .placeholder-hint {
+      font-size: 0.8rem;
+      color: var(--text-muted-dark);
+      max-width: 220px;
+    }
+
+    .portrait-vignette {
+      position: absolute;
+      inset-inline: 0;
+      bottom: 0;
+      padding: 2.5rem 1.35rem 1.2rem;
+      background: linear-gradient(to top, rgba(20, 19, 17, 0.96) 20%, transparent 100%);
+      z-index: 2;
+    }
+
+    .portrait-vignette-name {
+      font-size: 1.08rem;
+      font-weight: 800;
+      color: var(--text-on-dark);
+    }
+
+    .portrait-vignette-title {
+      font-size: 0.81rem;
+      color: var(--gold-light);
+      font-weight: 600;
+    }
+
+    .floating-badge {
+      position: absolute;
+      bottom: -18px;
+      inset-inline-start: -24px;
+      z-index: 3;
+      background: rgba(28, 26, 23, 0.9);
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+      border: 1px solid rgba(212, 163, 89, 0.42);
+      border-radius: var(--radius-md);
+      padding: 0.95rem 1.2rem;
+      display: flex;
+      align-items: center;
+      gap: 0.85rem;
+      box-shadow: 0 18px 40px rgba(0, 0, 0, 0.45);
+      max-width: 275px;
+    }
+
+    .floating-badge-icon {
+      width: 44px;
+      height: 44px;
+      border-radius: 10px;
+      background: var(--gold-tint);
+      border: 1px solid var(--border-dark);
+      color: var(--gold);
+      display: grid;
+      place-items: center;
+      flex-shrink: 0;
+    }
+
+    .floating-badge-num {
+      font-family: var(--font-display);
+      font-size: 1.3rem;
+      font-weight: 800;
+      color: var(--gold-light);
+      line-height: 1.1;
+    }
+
+    .floating-badge-label {
+      font-size: 0.78rem;
+      color: var(--text-on-dark);
+      line-height: 1.35;
+    }
+
+    /* Finace Signature Bottom 3-Column Value Pillars */
+    .hero-pillars {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 1.25rem;
+      margin-top: 0.65rem;
+    }
+
+    .pillar-card {
+      background: rgba(34, 31, 27, 0.8);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      border: 1px solid rgba(255, 255, 255, 0.08);
+      border-top: 2px solid rgba(212, 163, 89, 0.48);
+      border-radius: var(--radius-md);
+      padding: 1.4rem 1.45rem;
+      transition: transform var(--transition), border-color var(--transition), background var(--transition);
+    }
+
+    .pillar-card:hover {
+      transform: translateY(-5px);
+      border-color: var(--gold);
+      background: rgba(38, 34, 29, 0.95);
+    }
+
+    .pillar-icon {
+      width: 42px;
+      height: 42px;
+      border-radius: 10px;
+      background: var(--gold-tint);
+      color: var(--gold);
+      display: grid;
+      place-items: center;
+      margin-bottom: 0.9rem;
+    }
+
+    .pillar-title {
+      font-size: 1.06rem;
+      font-weight: 700;
+      color: var(--text-on-dark);
+      margin-bottom: 0.4rem;
+    }
+
+    .pillar-desc {
+      font-size: 0.88rem;
+      color: var(--text-muted-dark);
+      line-height: 1.6;
+    }
+
+    /* Finace 4-Column KPI Trust Banner */
+    .kpi-banner {
+      background: #1b1916;
+      border-block: 1px solid var(--border-dark);
+      padding: 2.35rem 0;
+    }
+
+    .kpi-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 1.4rem;
+    }
+
+    .kpi-item {
+      display: flex;
+      align-items: center;
+      gap: 1rem;
+      padding: 0.85rem 1rem;
+      border-radius: var(--radius-md);
+      background: rgba(255, 255, 255, 0.02);
+      border: 1px solid rgba(255, 255, 255, 0.05);
+      transition: border-color var(--transition), transform var(--transition);
+    }
+
+    .kpi-item:hover {
+      border-color: var(--border-dark);
+      transform: translateY(-3px);
+    }
+
+    .kpi-icon {
+      width: 50px;
+      height: 50px;
+      border-radius: 12px;
+      background: var(--gold-tint);
+      color: var(--gold);
+      display: grid;
+      place-items: center;
+      flex-shrink: 0;
+    }
+
+    .kpi-value {
+      font-family: var(--font-display);
+      font-size: 1.85rem;
+      font-weight: 800;
+      color: var(--text-on-dark);
+      line-height: 1.1;
+    }
+
+    .kpi-label {
+      font-size: 0.85rem;
+      color: var(--text-muted-dark);
+      margin-top: 0.2rem;
+    }
+
+    /* ==========================================================================
+       SECTION 2: FOCUS & PHILOSOPHY (CREAM + 1+4 ASYMMETRIC GRID)
+       ========================================================================== */
+    .focus-split {
+      display: grid;
+      grid-template-columns: 1.05fr 1fr;
+      gap: 2.5rem;
+      align-items: start;
+      margin-bottom: 2.75rem;
+    }
+
+    .philosophy-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border-light);
+      border-radius: var(--radius-lg);
+      padding: 2.2rem;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .philosophy-quote {
+      font-size: 1.14rem;
+      font-weight: 700;
+      color: var(--text-on-light);
+      border-inline-start: 3px solid var(--gold);
+      padding-inline-start: 1.1rem;
+      margin-bottom: 1.25rem;
+      line-height: 1.65;
+    }
+
+    .philosophy-text {
+      color: var(--text-muted-light);
+      font-size: 0.97rem;
+      margin-bottom: 1rem;
+    }
+
+    .philosophy-text:last-child {
+      margin-bottom: 0;
+    }
+
+    .inset-dark-panel {
+      background: var(--bg-dark);
+      color: var(--text-on-dark);
+      border-radius: var(--radius-lg);
+      padding: 2.2rem;
+      border: 1px solid var(--border-dark);
+      box-shadow: var(--shadow-md);
+    }
+
+    .inset-dark-panel h3 {
+      font-size: 1.32rem;
+      color: var(--gold-light);
+      margin-bottom: 1.2rem;
+    }
+
+    .expertise-list {
+      display: flex;
+      flex-direction: column;
+      gap: 1.05rem;
+    }
+
+    .expertise-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 0.9rem;
+      padding-bottom: 1rem;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.07);
+    }
+
+    .expertise-item:last-child {
+      padding-bottom: 0;
+      border-bottom: none;
+    }
+
+    .expertise-marker {
+      width: 30px;
+      height: 30px;
+      border-radius: 8px;
+      background: var(--gold-tint);
+      color: var(--gold);
+      display: grid;
+      place-items: center;
+      font-weight: 800;
+      font-size: 0.84rem;
+      flex-shrink: 0;
+      margin-top: 0.15rem;
+    }
+
+    .expertise-title {
+      font-weight: 700;
+      font-size: 1rem;
+      margin-bottom: 0.2rem;
+    }
+
+    .expertise-desc {
+      font-size: 0.87rem;
+      color: var(--text-muted-dark);
+    }
+
+    /* 1 + 4 Asymmetric Grid */
+    .asymmetric-grid {
+      display: grid;
+      grid-template-columns: 1.35fr 1fr 1fr;
+      gap: 1.25rem;
+    }
+
+    .asym-lead-card {
+      grid-row: span 2;
+      background: var(--bg-dark);
+      color: var(--text-on-dark);
+      border-radius: var(--radius-lg);
+      padding: 2rem;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      border: 1px solid var(--border-dark);
+      position: relative;
+      overflow: hidden;
+    }
+
+    .asym-lead-card::after {
+      content: "";
+      position: absolute;
+      bottom: -40px;
+      inset-inline-end: -40px;
+      width: 170px;
+      height: 170px;
+      border-radius: 50%;
+      background: radial-gradient(circle, var(--gold-tint) 0%, transparent 70%);
+      pointer-events: none;
+    }
+
+    .asym-lead-badge {
+      display: inline-block;
+      padding: 0.35rem 0.85rem;
+      border-radius: var(--radius-pill);
+      background: var(--gold-tint);
+      color: var(--gold-light);
+      font-size: 0.78rem;
+      font-weight: 700;
+      margin-bottom: 1.1rem;
+    }
+
+    .asym-lead-card h3 {
+      font-size: 1.45rem;
+      margin-bottom: 0.85rem;
+    }
+
+    .asym-lead-card p {
+      font-size: 0.94rem;
+      color: var(--text-muted-dark);
+      margin-bottom: 1.5rem;
+    }
+
+    .asym-mini-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border-light);
+      border-radius: var(--radius-md);
+      padding: 1.5rem;
+      box-shadow: var(--shadow-sm);
+      transition: transform var(--transition), border-color var(--transition), box-shadow var(--transition);
+    }
+
+    .asym-mini-card:hover {
+      transform: translateY(-4px);
+      border-color: var(--gold);
+      box-shadow: var(--shadow-md);
+    }
+
+    .asym-mini-icon {
+      width: 40px;
+      height: 40px;
+      border-radius: 10px;
+      background: rgba(212, 163, 89, 0.16);
+      color: var(--gold-dark);
+      display: grid;
+      place-items: center;
+      margin-bottom: 0.9rem;
+    }
+
+    .asym-mini-card h4 {
+      font-size: 1.04rem;
+      margin-bottom: 0.45rem;
+    }
+
+    .asym-mini-card p {
+      font-size: 0.88rem;
+      color: var(--text-muted-light);
+    }
+
+    /* ==========================================================================
+       SECTION 3: FINACE 01–05 NUMBERED ADVISORY & SERVICES SHOWCASE
+       ========================================================================== */
+    .showcase-grid {
+      display: grid;
+      grid-template-columns: repeat(5, 1fr);
+      gap: 1.15rem;
+    }
+
+    .showcase-card {
+      background: var(--bg-card);
+      color: var(--text-on-light);
+      border-radius: var(--radius-md);
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      border: 1px solid rgba(255, 255, 255, 0.08);
+      box-shadow: 0 12px 30px rgba(0, 0, 0, 0.25);
+      transition: transform var(--transition), box-shadow var(--transition);
+    }
+
+    .showcase-card:hover {
+      transform: translateY(-6px);
+      box-shadow: 0 20px 42px rgba(0, 0, 0, 0.4);
+    }
+
+    .showcase-media {
+      position: relative;
+      height: 175px;
+      overflow: hidden;
+      background: #1f1c18;
+    }
+
+    .showcase-media img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform 0.55s ease;
+    }
+
+    .showcase-card:hover .showcase-media img {
+      transform: scale(1.07);
+    }
+
+    .showcase-media-overlay {
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(to top, rgba(20, 19, 17, 0.65), transparent 60%);
+    }
+
+    .showcase-num {
+      position: absolute;
+      bottom: 0;
+      inset-inline-start: 0;
+      background: linear-gradient(135deg, var(--gold), var(--gold-dark));
+      color: #141311;
+      font-family: var(--font-display);
+      font-weight: 800;
+      font-size: 1rem;
+      padding: 0.35rem 0.78rem;
+      border-top-end-radius: 10px;
+      z-index: 2;
+    }
+
+    .showcase-body {
+      padding: 1.25rem 1.15rem 1.35rem;
+      display: flex;
+      flex-direction: column;
+      flex-grow: 1;
+    }
+
+    .showcase-tag {
+      font-size: 0.74rem;
+      font-weight: 700;
+      color: var(--gold-dark);
+      text-transform: uppercase;
+      margin-bottom: 0.35rem;
+    }
+
+    .showcase-title {
+      font-size: 1.03rem;
+      font-weight: 800;
+      margin-bottom: 0.5rem;
+      color: var(--text-on-light);
+    }
+
+    .showcase-desc {
+      font-size: 0.85rem;
+      color: var(--text-muted-light);
+      line-height: 1.55;
+      margin-bottom: 1rem;
+      flex-grow: 1;
+    }
+
+    .showcase-action {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.4rem;
+      font-size: 0.85rem;
+      font-weight: 700;
+      color: var(--gold-dark);
+      padding-top: 0.65rem;
+      border-top: 1px solid var(--border-light);
+      width: 100%;
+      justify-content: space-between;
+    }
+
+    .showcase-action:hover {
+      color: var(--text-on-light);
+    }
+
+    /* ==========================================================================
+       SECTION 4: EXECUTIVE TIMELINE & ACADEMIC CREDENTIALS
+       ========================================================================== */
+    .exp-edu-grid {
+      display: grid;
+      grid-template-columns: 1.08fr 0.92fr;
+      gap: 2.5rem;
+      align-items: start;
+    }
+
+    .timeline {
+      position: relative;
+      display: flex;
+      flex-direction: column;
+      gap: 1.5rem;
+      padding-inline-start: 1.75rem;
+    }
+
+    .timeline::before {
+      content: "";
+      position: absolute;
+      top: 0.4rem;
+      bottom: 0.4rem;
+      inset-inline-start: 7px;
+      width: 2px;
+      background: linear-gradient(to bottom, var(--gold), rgba(212, 163, 89, 0.2));
+    }
+
+    .timeline-card {
+      position: relative;
+      background: var(--bg-card);
+      border: 1px solid var(--border-light);
+      border-radius: var(--radius-md);
+      padding: 1.75rem;
+      box-shadow: var(--shadow-sm);
+      transition: transform var(--transition), border-color var(--transition);
+    }
+
+    .timeline-card:hover {
+      transform: translateY(-3px);
+      border-color: var(--gold);
+    }
+
+    .timeline-card::before {
+      content: "";
+      position: absolute;
+      top: 1.85rem;
+      inset-inline-start: -1.78rem;
+      width: 14px;
+      height: 14px;
+      border-radius: 50%;
+      background: var(--gold);
+      border: 3px solid var(--bg-cream);
+      box-shadow: 0 0 0 2px var(--gold);
+    }
+
+    .timeline-meta {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.5rem;
+      margin-bottom: 0.65rem;
+    }
+
+    .timeline-period {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.4rem;
+      font-size: 0.82rem;
+      font-weight: 700;
+      padding: 0.3rem 0.75rem;
+      border-radius: var(--radius-pill);
+      background: rgba(212, 163, 89, 0.16);
+      color: var(--gold-dark);
+    }
+
+    .timeline-status {
+      font-size: 0.78rem;
+      font-weight: 700;
+      color: #166534;
+      background: #dcfce7;
+      padding: 0.24rem 0.68rem;
+      border-radius: var(--radius-pill);
+    }
+
+    .timeline-role {
+      font-size: 1.2rem;
+      font-weight: 800;
+      margin-bottom: 0.25rem;
+    }
+
+    .timeline-org {
+      font-size: 0.94rem;
+      font-weight: 700;
+      color: var(--gold-dark);
+      margin-bottom: 0.75rem;
+    }
+
+    .timeline-desc {
+      font-size: 0.92rem;
+      color: var(--text-muted-light);
+    }
+
+    .edu-list {
+      display: flex;
+      flex-direction: column;
+      gap: 1rem;
+    }
+
+    .edu-item {
+      background: rgba(255, 255, 255, 0.03);
+      border: 1px solid rgba(255, 255, 255, 0.08);
+      border-radius: var(--radius-md);
+      padding: 1.1rem 1.25rem;
+      transition: border-color var(--transition), background var(--transition);
+    }
+
+    .edu-item:hover {
+      border-color: var(--gold);
+      background: rgba(212, 163, 89, 0.06);
+    }
+
+    .edu-year {
+      font-size: 0.79rem;
+      font-weight: 700;
+      color: var(--gold);
+      margin-bottom: 0.25rem;
+    }
+
+    .edu-degree {
+      font-size: 1rem;
+      font-weight: 700;
+      color: var(--text-on-dark);
+      margin-bottom: 0.2rem;
+    }
+
+    .edu-school {
+      font-size: 0.87rem;
+      color: var(--text-muted-dark);
+    }
+
+    /* ==========================================================================
+       SECTION 5: CAPABILITIES STRIP (6-COL) + FILTERABLE SKILLS MATRIX
+       ========================================================================== */
+    .capabilities-strip {
+      display: grid;
+      grid-template-columns: repeat(6, 1fr);
+      gap: 1rem;
+      padding: 1.75rem;
+      border-radius: var(--radius-lg);
+      background: var(--bg-dark-elevated);
+      border: 1px solid var(--border-dark);
+      margin-bottom: 2.5rem;
+    }
+
+    .capability-item {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+      gap: 0.65rem;
+      padding: 0.85rem 0.5rem;
+      border-radius: var(--radius-sm);
+      transition: background var(--transition), transform var(--transition);
+    }
+
+    .capability-item:hover {
+      background: rgba(212, 163, 89, 0.08);
+      transform: translateY(-3px);
+    }
+
+    .capability-icon {
+      width: 44px;
+      height: 44px;
+      border-radius: 12px;
+      background: var(--gold-tint);
+      color: var(--gold);
+      display: grid;
+      place-items: center;
+    }
+
+    .capability-label {
+      font-size: 0.84rem;
+      font-weight: 700;
+      color: var(--text-on-dark);
+      line-height: 1.35;
+    }
+
+    .skills-tabs {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.65rem;
+      margin-bottom: 1.75rem;
+    }
+
+    .tab-btn {
+      padding: 0.55rem 1.15rem;
+      border-radius: var(--radius-pill);
+      font-size: 0.88rem;
+      font-weight: 700;
+      border: 1px solid rgba(255, 255, 255, 0.14);
+      color: var(--text-muted-dark);
+      background: rgba(255, 255, 255, 0.03);
+      transition: all var(--transition);
+    }
+
+    .tab-btn:hover {
+      border-color: var(--gold);
+      color: var(--text-on-dark);
+    }
+
+    .tab-btn.active {
+      background: var(--gold);
+      color: #141311;
+      border-color: var(--gold);
+    }
+
+    .skills-cloud {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.72rem;
+    }
+
+    .skill-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.45rem;
+      padding: 0.55rem 1rem;
+      border-radius: var(--radius-sm);
+      background: var(--bg-dark-card);
+      border: 1px solid rgba(255, 255, 255, 0.08);
+      color: var(--text-on-dark);
+      font-size: 0.88rem;
+      font-weight: 600;
+      transition: all var(--transition);
+    }
+
+    .skill-pill::before {
+      content: "";
+      width: 6px;
+      height: 6px;
+      border-radius: 50%;
+      background: var(--gold);
+    }
+
+    .skill-pill:hover {
+      border-color: var(--gold);
+      background: var(--gold-tint);
+      transform: translateY(-2px);
+    }
+
+    .skill-pill.is-hidden {
+      display: none;
+    }
+
+    /* ==========================================================================
+       SECTION 6: FINACE CONVERSION BANNER + FOOTER
+       ========================================================================== */
+    .cta-banner {
+      background: var(--bg-dark);
+      color: var(--text-on-dark);
+      border-radius: var(--radius-xl);
+      border: 1px solid var(--border-dark);
+      padding: 2.5rem;
+      display: grid;
+      grid-template-columns: 0.9fr 1.4fr auto;
+      align-items: center;
+      gap: 2.25rem;
+      box-shadow: var(--shadow-lg);
+    }
+
+    .cta-visual {
+      border-radius: var(--radius-md);
+      overflow: hidden;
+      height: 205px;
+      border: 1px solid rgba(212, 163, 89, 0.3);
+    }
+
+    .cta-visual img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .cta-content h3 {
+      font-size: clamp(1.45rem, 2.5vw, 1.95rem);
+      margin-bottom: 0.9rem;
+    }
+
+    .cta-content h3 span {
+      color: var(--gold);
+    }
+
+    .cta-checklist {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 0.65rem 1.25rem;
+    }
+
+    .cta-checklist li {
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+      font-size: 0.9rem;
+      color: var(--text-muted-dark);
+    }
+
+    .cta-checklist svg {
+      color: var(--gold);
+      flex-shrink: 0;
+    }
+
+    .cta-actions {
+      display: flex;
+      flex-direction: column;
+      gap: 0.75rem;
+    }
+
+    /* Footer */
+    .site-footer {
+      background: #0e0d0b;
+      color: var(--text-on-dark);
+      border-top: 1px solid var(--border-dark);
+      padding: 4rem 0 2rem;
+    }
+
+    .footer-grid {
+      display: grid;
+      grid-template-columns: 1.3fr 0.8fr 1.15fr;
+      gap: 2.5rem;
+      padding-bottom: 2.5rem;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+    }
+
+    .footer-bio {
+      font-size: 0.92rem;
+      color: var(--text-muted-dark);
+      margin-top: 1rem;
+      max-width: 390px;
+    }
+
+    .footer-heading {
+      font-size: 1rem;
+      font-weight: 700;
+      color: var(--gold-light);
+      margin-bottom: 1rem;
+    }
+
+    .footer-links {
+      display: flex;
+      flex-direction: column;
+      gap: 0.65rem;
+    }
+
+    .footer-links a {
+      font-size: 0.92rem;
+      color: var(--text-muted-dark);
+    }
+
+    .footer-links a:hover {
+      color: var(--gold);
+    }
+
+    .footer-contact-cards {
+      display: flex;
+      flex-direction: column;
+      gap: 0.8rem;
+    }
+
+    .footer-contact-item {
+      display: flex;
+      align-items: center;
+      gap: 0.85rem;
+      padding: 0.85rem 1rem;
+      border-radius: var(--radius-md);
+      background: var(--bg-dark-elevated);
+      border: 1px solid rgba(255, 255, 255, 0.08);
+      transition: border-color var(--transition), transform var(--transition);
+    }
+
+    .footer-contact-item:hover {
+      border-color: var(--gold);
+      transform: translateY(-2px);
+    }
+
+    .footer-contact-icon {
+      width: 38px;
+      height: 38px;
+      border-radius: 9px;
+      background: var(--gold-tint);
+      color: var(--gold);
+      display: grid;
+      place-items: center;
+      flex-shrink: 0;
+    }
+
+    .footer-contact-label {
+      font-size: 0.76rem;
+      color: var(--text-muted-dark);
+    }
+
+    .footer-contact-value {
+      font-size: 0.9rem;
+      font-weight: 700;
+      color: var(--text-on-dark);
+      direction: ltr;
+      text-align: start;
+      word-break: break-word;
+    }
+
+    .footer-bottom {
+      padding-top: 1.5rem;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 1rem;
+      font-size: 0.84rem;
+      color: var(--text-muted-dark);
+    }
+
+    /* ==========================================================================
+       MODALS (DETAIL MODAL + UNIFIED DUAL CONTACT MODAL)
+       ========================================================================== */
+    .modal-overlay {
+      position: fixed;
+      inset: 0;
+      z-index: 2000;
+      background: rgba(12, 11, 9, 0.82);
+      backdrop-filter: blur(8px);
+      -webkit-backdrop-filter: blur(8px);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 1.25rem;
+    }
+
+    .modal-overlay.is-open {
+      display: flex;
+      animation: fadeModal 0.24s ease;
+    }
+
+    .modal-dialog {
+      width: min(100%, 590px);
+      max-height: 90vh;
+      overflow-y: auto;
+      background: var(--bg-dark-elevated);
+      color: var(--text-on-dark);
+      border: 1px solid var(--border-dark);
+      border-radius: var(--radius-lg);
+      padding: 2rem;
+      box-shadow: var(--shadow-lg);
+      position: relative;
+    }
+
+    .modal-header {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 1rem;
+      margin-bottom: 1.25rem;
+    }
+
+    .modal-title {
+      font-size: 1.4rem;
+      font-weight: 800;
+      color: var(--gold-light);
+    }
+
+    .modal-close {
+      width: 36px;
+      height: 36px;
+      border-radius: 9px;
+      background: rgba(255, 255, 255, 0.06);
+      color: var(--text-on-dark);
+      display: grid;
+      place-items: center;
+      font-size: 1.2rem;
+      flex-shrink: 0;
+      transition: background var(--transition), color var(--transition);
+    }
+
+    .modal-close:hover {
+      background: var(--gold);
+      color: #141311;
+    }
+
+    .detail-tag {
+      display: inline-block;
+      padding: 0.3rem 0.85rem;
+      border-radius: var(--radius-pill);
+      background: var(--gold-tint);
+      color: var(--gold-light);
+      font-size: 0.78rem;
+      font-weight: 700;
+      margin-bottom: 0.85rem;
+    }
+
+    .detail-desc {
+      color: var(--text-muted-dark);
+      font-size: 0.96rem;
+      margin-bottom: 1.25rem;
+      line-height: 1.75;
+    }
+
+    .detail-deliverables {
+      display: flex;
+      flex-direction: column;
+      gap: 0.65rem;
+      margin-bottom: 1.5rem;
+      padding: 1.15rem;
+      border-radius: var(--radius-md);
+      background: rgba(255, 255, 255, 0.03);
+      border: 1px solid rgba(255, 255, 255, 0.07);
+    }
+
+    .detail-deliverables li {
+      display: flex;
+      align-items: center;
+      gap: 0.55rem;
+      font-size: 0.9rem;
+    }
+
+    .detail-deliverables li::before {
+      content: "✦";
+      color: var(--gold);
+      font-size: 0.85rem;
+    }
+
+    .inquiry-label {
+      display: block;
+      font-size: 0.86rem;
+      font-weight: 700;
+      color: var(--text-muted-dark);
+      margin-bottom: 0.6rem;
+    }
+
+    .inquiry-pills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.55rem;
+      margin-bottom: 1.25rem;
+    }
+
+    .pill-option {
+      padding: 0.48rem 0.95rem;
+      border-radius: var(--radius-pill);
+      border: 1px solid rgba(255, 255, 255, 0.14);
+      background: rgba(255, 255, 255, 0.03);
+      color: var(--text-muted-dark);
+      font-size: 0.83rem;
+      font-weight: 700;
+      transition: all var(--transition);
+    }
+
+    .pill-option:hover {
+      border-color: var(--gold);
+      color: var(--text-on-dark);
+    }
+
+    .pill-option.active {
+      background: var(--gold);
+      color: #141311;
+      border-color: var(--gold);
+    }
+
+    .form-row {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 0.85rem;
+      margin-bottom: 1rem;
+    }
+
+    .form-group {
+      margin-bottom: 1rem;
+    }
+
+    .form-control {
+      width: 100%;
+      padding: 0.78rem 0.95rem;
+      border-radius: var(--radius-sm);
+      border: 1px solid rgba(255, 255, 255, 0.14);
+      background: var(--bg-dark);
+      color: var(--text-on-dark);
+      font-family: inherit;
+      font-size: 0.92rem;
+      transition: border-color var(--transition);
+    }
+
+    .form-control:focus {
+      outline: none;
+      border-color: var(--gold);
+    }
+
+    textarea.form-control {
+      min-height: 122px;
+      resize: vertical;
+      line-height: 1.6;
+    }
+
+    .modal-send-actions {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 0.85rem;
+      margin-top: 0.5rem;
+    }
+
+    .btn-whatsapp {
+      background: #1f8a4c;
+      color: #ffffff;
+    }
+
+    .btn-whatsapp:hover {
+      background: #25a35a;
+      transform: translateY(-2px);
+    }
+
+    .btn-email {
+      background: linear-gradient(135deg, var(--gold), var(--gold-dark));
+      color: #141311;
+    }
+
+    .btn-email:hover {
+      background: linear-gradient(135deg, var(--gold-light), var(--gold));
+      transform: translateY(-2px);
+    }
+
+    /* Scroll Reveal */
+    .reveal {
+      opacity: 0;
+      transform: translateY(22px);
+      transition: opacity 0.65s cubic-bezier(0.22, 1, 0.36, 1), transform 0.65s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    .reveal.is-visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    @keyframes fadeModal {
+      from { opacity: 0; }
+      to { opacity: 1; }
+    }
+
+    @keyframes mobilePageFade {
+      from { opacity: 0; transform: translateY(8px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    /* Mobile Bottom Nav Hidden on Desktop */
+    .mobile-bottom-nav {
+      display: none;
+    }
+
+    /* ==========================================================================
+       RESPONSIVE BREAKPOINTS
+       ========================================================================== */
+    @media (max-width: 1120px) {
+      .showcase-grid {
+        grid-template-columns: repeat(3, 1fr);
+      }
+
+      .capabilities-strip {
+        grid-template-columns: repeat(3, 1fr);
+      }
+
+      .cta-banner {
+        grid-template-columns: 1fr;
+      }
+
+      .cta-visual {
+        height: 180px;
+      }
+
+      .cta-actions {
+        flex-direction: row;
+        flex-wrap: wrap;
+      }
+    }
+
+    @media (max-width: 980px) {
+      .hero-grid,
+      .focus-split,
+      .exp-edu-grid,
+      .footer-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .hero-pillars {
+        grid-template-columns: 1fr;
+      }
+
+      .kpi-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      .asymmetric-grid {
+        grid-template-columns: 1fr 1fr;
+      }
+
+      .asym-lead-card {
+        grid-column: span 2;
+        grid-row: auto;
+      }
+    }
+
+    /* MANDATORY MOBILE APP-STYLE PAGED VIEWPORT (<= 860px) */
+    @media (max-width: 860px) {
+      .nav-links,
+      .header-cta {
+        display: none;
+      }
+
+      .site-header {
+        height: 66px;
+      }
+
+      main > section,
+      footer.site-footer {
+        display: none !important;
+      }
+
+      main > section.mobile-page-active,
+      footer.site-footer.mobile-page-active {
+        display: block !important;
+        animation: mobilePageFade 0.28s ease;
+      }
+
+      main > section.mobile-page-active {
+        min-height: calc(100vh - 66px);
+        padding-top: calc(66px + 1.5rem);
+        padding-bottom: calc(88px + env(safe-area-inset-bottom));
+      }
+
+      /* Home section wrapper holds both .hero and .kpi-banner cleanly */
+      section#home.mobile-page-active {
+        padding-top: 0;
+        padding-bottom: calc(74px + env(safe-area-inset-bottom));
+      }
+
+      section#home.mobile-page-active .hero {
+        padding-top: calc(66px + 1.5rem);
+        min-height: auto;
+      }
+
+      /* Contact section + Footer combine seamlessly on Contact tab */
+      section#contact.mobile-page-active {
+        min-height: auto;
+        padding-bottom: 2rem;
+      }
+
+      footer.site-footer.mobile-page-active {
+        padding-top: 2.5rem;
+        padding-bottom: calc(96px + env(safe-area-inset-bottom));
+      }
+
+      .hero-portrait-column {
+        gap: 1rem;
+      }
+
+      .hero-portrait-wrap {
+        max-width: 310px;
+      }
+
+      .floating-badge {
+        position: static;
+        width: 100%;
+        max-width: 310px;
+        justify-content: center;
+      }
+
+      .showcase-grid,
+      .asymmetric-grid,
+      .cta-checklist,
+      .form-row,
+      .modal-send-actions {
+        grid-template-columns: 1fr;
+      }
+
+      .asym-lead-card {
+        grid-column: auto;
+      }
+
+      .capabilities-strip {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      .mobile-bottom-nav {
+        position: fixed;
+        bottom: 0;
+        inset-inline: 0;
+        z-index: 1050;
+        display: grid;
+        grid-template-columns: repeat(6, 1fr);
+        background: rgba(18, 17, 15, 0.96);
+        backdrop-filter: blur(16px);
+        -webkit-backdrop-filter: blur(16px);
+        border-top: 1px solid var(--border-dark);
+        padding: 0.45rem 0.25rem calc(0.45rem + env(safe-area-inset-bottom));
+        box-shadow: 0 -8px 28px rgba(0, 0, 0, 0.45);
+      }
+
+      .mobile-nav-btn {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        gap: 0.24rem;
+        padding: 0.4rem 0.2rem;
+        border-radius: 10px;
+        color: var(--text-muted-dark);
+        font-size: 0.67rem;
+        font-weight: 700;
+        transition: color var(--transition), background var(--transition);
+      }
+
+      .mobile-nav-btn svg {
+        width: 19px;
+        height: 19px;
+      }
+
+      .mobile-nav-btn.active {
+        color: var(--gold);
+        background: var(--gold-tint);
+      }
+    }
+
+    @media (max-width: 480px) {
+      .kpi-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .modal-dialog {
+        padding: 1.4rem;
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      *, *::before, *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+      }
+      .reveal { opacity: 1; transform: none; }
+    }
+  </style>
+</head>
+<body>
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+  <!-- ========================================================================
+       STICKY HEADER
+       ======================================================================== -->
+  <header class="site-header" id="siteHeader">
+    <div class="container header-inner">
+      <a href="#home" class="brand" data-page-target="home">
+        <span class="brand-monogram">AS</span>
+        <span class="brand-text">
+          <span class="brand-name" data-i18n="brandName">د. أشرف شنيف</span>
+          <span class="brand-role" data-i18n="brandRole">اقتصاديات الطيران والاستثمار</span>
+        </span>
+      </a>
+
+      <nav class="nav-links" aria-label="Main Navigation">
+        <a href="#home" class="nav-link active" data-i18n="navHome" data-page-target="home">الرئيسية</a>
+        <a href="#focus" class="nav-link" data-i18n="navFocus" data-page-target="focus">مجالات التركيز</a>
+        <a href="#projects" class="nav-link" data-i18n="navProjects" data-page-target="projects">الخدمات الاستشارية</a>
+        <a href="#experience" class="nav-link" data-i18n="navExperience" data-page-target="experience">المسيرة والمؤهلات</a>
+        <a href="#skills" class="nav-link" data-i18n="navSkills" data-page-target="skills">المهارات</a>
+        <a href="#contact" class="nav-link" data-i18n="navContact" data-page-target="contact">التواصل</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button type="button" class="lang-toggle" id="langToggle" aria-label="Switch Language">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <circle cx="12" cy="12" r="10"></circle>
+            <path d="M2 12h20M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path>
+          </svg>
+          <span id="langToggleLabel">EN</span>
+        </button>
+
+        <button type="button" class="btn btn-gold btn-sm header-cta" data-open-contact data-i18n="navCta">
+          طلب استشارة
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- ======================================================================
+         PAGE 1: HERO + 3 FINACE PILLARS + 4-COL KPI TRUST STRIP
+         ====================================================================== -->
+    <section id="home" class="hero-wrapper mobile-page-active" data-page="home">
+      <div class="hero">
+        <div class="hero-bg" style="background-image: url('https://images.unsplash.com/photo-1767053853571-fbc0f931855e?fm=jpg&q=60&w=3000&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D');" aria-hidden="true"></div>
+        <div class="hero-overlay" aria-hidden="true"></div>
+
+        <div class="container hero-inner">
+          <div class="hero-grid">
+            <!-- Hero Executive Copy -->
+            <div class="hero-copy">
+              <div class="hero-badge">
+                <span class="hero-badge-dot"></span>
+                <span data-i18n="heroBadge">دكتوراه في إدارة الأعمال | الهيئة العامة للطيران المدني والأرصاد (CAMA)</span>
+              </div>
+
+              <h1 class="hero-title" data-i18n="heroTitle">
+                قيادة <span class="accent">الاستثمار والتسويق</span> في قطاع الطيران المدني برؤية بحثية مستدامة
+              </h1>
+
+              <p class="hero-subtitle" data-i18n="heroSubtitle">
+                أكثر من ربع قرن من الخبرة الميدانية والقيادية في النقل الجوي والطيران المدني؛ نمزج بين صرامة البحث العلمي المحكّم وفق معايير Scopus وواقع الممارسة التنفيذية لتعظيم العائد الاستثماري والتميز المؤسسي.
+              </p>
+
+              <div class="hero-meta-strip">
+                <span class="hero-meta-item">
+                  <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                    <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                    <circle cx="12" cy="10" r="3"></circle>
+                  </svg>
+                  <span data-i18n="heroLocation">صنعاء، الجمهورية اليمنية</span>
+                </span>
+                <span class="hero-meta-item">
+                  <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                    <path d="M22 10v6M2 10l10-5 10 5-10 5z"></path>
+                    <path d="M6 12v5c3 3 9 3 12 0v-5"></path>
+                  </svg>
+                  <span data-i18n="heroAffil">جامعة صنعاء &amp; كلية ماستريخت للإدارة (MSM)</span>
+                </span>
+              </div>
+
+              <div class="hero-actions">
+                <button type="button" class="btn btn-gold" data-open-contact>
+                  <span data-i18n="heroBtnPrimary">تواصل واستشارات تنفيذية</span>
+                  <span class="dir-arrow" aria-hidden="true">←</span>
+                </button>
+                <a href="#projects" class="btn btn-outline-light" data-page-target="projects" data-i18n="heroBtnSecondary">
+                  استكشف المجالات الاستشارية
+                </a>
+              </div>
+            </div>
+
+            <!-- 4:5 Executive Portrait Frame + Floating Credential Badge -->
+            <div class="hero-portrait-column">
+              <div class="hero-portrait-wrap">
+                <img
+                  id="heroPortraitImg"
+                  class="hero-portrait-img"
+                  src=""
+                  alt="د. أشرف شنيف — Dr. Ashraf Shenaif"
+                />
+                <div id="portraitPlaceholder" class="hero-portrait-placeholder">
+                  <div class="placeholder-monogram">AS</div>
+                  <p class="placeholder-hint" data-i18n="portraitHint">إطار الصورة التنفيذية (4:5) — أضف رابط الصورة في PORTRAIT_SRC</p>
+                </div>
+                <div class="portrait-vignette">
+                  <div class="portrait-vignette-name" data-i18n="portraitName">د. أشرف شنيف</div>
+                  <div class="portrait-vignette-title" data-i18n="portraitTitle">مدير عام التسويق والاستثمار — CAMA</div>
+                </div>
+              </div>
+
+              <div class="floating-badge">
+                <div class="floating-badge-icon" aria-hidden="true">
+                  <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"></path>
+                  </svg>
+                </div>
+                <div>
+                  <div class="floating-badge-num">+25</div>
+                  <div class="floating-badge-label" data-i18n="floatingBadgeLabel">عاماً من الخبرة في قطاع الطيران والاستثمار</div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Finace Signature Bottom 3-Column Translucent Value Pillars -->
+          <div class="hero-pillars">
+            <article class="pillar-card">
+              <div class="pillar-icon" aria-hidden="true">
+                <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M12 20V10M18 20V4M6 20v-4"></path>
+                </svg>
+              </div>
+              <h2 class="pillar-title" data-i18n="pillar1Title">إدارة الاستثمار والطيران المدني</h2>
+              <p class="pillar-desc" data-i18n="pillar1Desc">تطوير الفرص الاستثمارية وتنمية الإيرادات في قطاع الطيران المدني وفق دراسات جدوى دقيقة.</p>
+            </article>
+
+            <article class="pillar-card">
+              <div class="pillar-icon" aria-hidden="true">
+                <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <polygon points="12 2 2 7 12 12 22 7 12 2"></polygon>
+                  <polyline points="2 17 12 22 22 17"></polyline>
+                  <polyline points="2 12 12 17 22 12"></polyline>
+                </svg>
+              </div>
+              <h2 class="pillar-title" data-i18n="pillar2Title">الاستدامة المؤسسية والتخطيط الاستراتيجي</h2>
+              <p class="pillar-desc" data-i18n="pillar2Desc">بناء استراتيجيات الميزة التنافسية وربط جودة الخدمات بأهداف التنمية المستدامة (SDGs).</p>
+            </article>
+
+            <article class="pillar-card">
+              <div class="pillar-icon" aria-hidden="true">
+                <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"></path>
+                  <path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"></path>
+                </svg>
+              </div>
+              <h2 class="pillar-title" data-i18n="pillar3Title">البحث العلمي والنشر في Scopus</h2>
+              <p class="pillar-desc" data-i18n="pillar3Desc">إنتاج أبحاث محكمة باللغتين العربية والإنجليزية في علوم الإدارة، الطيران، والفضاء.</p>
+            </article>
+          </div>
+        </div>
+      </div>
+
+      <!-- Finace 4-Column KPI Trust Banner -->
+      <div class="kpi-banner">
+        <div class="container kpi-grid">
+          <div class="kpi-item">
+            <div class="kpi-icon" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <circle cx="12" cy="12" r="10"></circle>
+                <polyline points="12 6 12 12 16 14"></polyline>
+              </svg>
+            </div>
+            <div>
+              <div class="kpi-value" data-counter="25" data-prefix="+">+25</div>
+              <div class="kpi-label" data-i18n="kpi1Label">عاماً في قطاع الطيران والنقل الجوي</div>
+            </div>
+          </div>
+
+          <div class="kpi-item">
+            <div class="kpi-icon" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <rect x="2" y="7" width="20" height="14" rx="2"></rect>
+                <path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"></path>
+              </svg>
+            </div>
+            <div>
+              <div class="kpi-value" data-counter="14" data-suffix="+">14+</div>
+              <div class="kpi-label" data-i18n="kpi2Label">عاماً في قيادة التسويق والاستثمار بـ CAMA</div>
+            </div>
+          </div>
+
+          <div class="kpi-item">
+            <div class="kpi-icon" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M22 10v6M2 10l10-5 10 5-10 5z"></path>
+                <path d="M6 12v5c3 3 9 3 12 0v-5"></path>
+              </svg>
+            </div>
+            <div>
+              <div class="kpi-value" data-counter="5">5</div>
+              <div class="kpi-label" data-i18n="kpi3Label">درجات ومسارات أكاديمية عليا وبحثية</div>
+            </div>
+          </div>
+
+          <div class="kpi-item">
+            <div class="kpi-icon" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <polyline points="22 12 18 12 15 21 9 3 6 12 2 12"></polyline>
+              </svg>
+            </div>
+            <div>
+              <div class="kpi-value" data-counter="42" data-suffix="+">42+</div>
+              <div class="kpi-label" data-i18n="kpi4Label">مهارة قيادية واستثمارية معتمدة</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         PAGE 2: FOCUS & PHILOSOPHY (WARM CREAM + INSET DARK + 1+4 GRID)
+         ====================================================================== -->
+    <section id="focus" class="section-cream" data-page="focus">
+      <div class="container">
+        <div class="section-header reveal">
+          <div class="section-eyebrow" data-i18n="focusEyebrow">الرؤية المهنية ومجالات التركيز</div>
+          <h2 class="section-title" data-i18n="focusTitle">توازن دقيق بين واقع الممارسة الميدانية ورصانة البحث العلمي</h2>
+          <p class="section-subtitle" data-i18n="focusSubtitle">
+            رحلة مهنية بدأت من النقل الجوي وتطورت استراتيجياً لتشمل التسويق، تنمية الإيرادات، وإدارة الاستثمار في الطيران المدني.
+          </p>
+        </div>
+
+        <div class="focus-split">
+          <!-- Crisp White Philosophy Card -->
+          <div class="philosophy-card reveal">
+            <blockquote class="philosophy-quote" data-i18n="aboutQuote">
+              "أؤمن بأن الإدارة الحديثة هي مزيج دقيق بين واقع الممارسة الميدانية ورصانة البحث العلمي."
+            </blockquote>
+            <p class="philosophy-text" data-i18n="aboutP1">
+              على مدى أكثر من ربع قرن من العمل في قطاع الطيران، خضت رحلة مهنية ثرية بدأت من النقل الجوي وتطورت استراتيجياً لتشمل مجالات التسويق وإدارة الاستثمار في الهيئة العامة للطيران المدني والأرصاد (CAMA).
+            </p>
+            <p class="philosophy-text" data-i18n="aboutP2">
+              بصفتي أكاديمياً حاصلاً على درجة الدكتوراه في إدارة الأعمال، أكرس جهودي لربط مفاهيم الميزة التنافسية وجودة الخدمات بمتطلبات التنمية المستدامة (SDGs)، وقد تُوّج هذا الشغف بنشر أبحاث تخصصية باللغتين العربية والإنجليزية في مجلات علمية محكمة وفق معايير Scopus تغطي علوم الإدارة، الطيران، والفضاء.
+            </p>
+          </div>
+
+          <!-- Inset Dark Rounded Expertise Block -->
+          <div class="inset-dark-panel reveal">
+            <h3 data-i18n="expertiseHeading">مجالات التركيز والخبرة الأساسية</h3>
+            <div class="expertise-list">
+              <div class="expertise-item">
+                <div class="expertise-marker">01</div>
+                <div>
+                  <div class="expertise-title" data-i18n="expCore1Title">استراتيجيات الاستدامة المؤسسية والتميز الإداري</div>
+                  <div class="expertise-desc" data-i18n="expCore1Desc">تصميم أطر حوكمة واستدامة تربط الأداء المؤسسي بأهداف التنمية المستدامة والميزة التنافسية.</div>
+                </div>
+              </div>
+
+              <div class="expertise-item">
+                <div class="expertise-marker">02</div>
+                <div>
+                  <div class="expertise-title" data-i18n="expCore2Title">إدارة الاستثمار والتسويق في قطاع الطيران المدني</div>
+                  <div class="expertise-desc" data-i18n="expCore2Desc">تنمية الإيرادات غير الملاحية، دراسة الفرص الاستثمارية، وإدارة المعارض والاتصالات الاستراتيجية.</div>
+                </div>
+              </div>
+
+              <div class="expertise-item">
+                <div class="expertise-marker">03</div>
+                <div>
+                  <div class="expertise-title" data-i18n="expCore3Title">تطوير جودة الخدمات في بيئات العمل عالية الحساسية</div>
+                  <div class="expertise-desc" data-i18n="expCore3Desc">تحسين سير العمل ورفع جودة الخدمة وفق معايير النقل الجوي الدولي (IATA) وبيئات الطيران الدقيقة.</div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- 1 + 4 Asymmetric Grid -->
+        <div class="asymmetric-grid reveal">
+          <div class="asym-lead-card">
+            <div>
+              <span class="asym-lead-badge" data-i18n="asymLeadBadge">الركيزة الأكاديمية والبحثية</span>
+              <h3 data-i18n="asymLeadTitle">جسر بين اقتصاديات الطيران والنشر العلمي العالمي (Scopus)</h3>
+              <p data-i18n="asymLeadDesc">
+                دمج الممارسة التنفيذية في الطيران المدني مع منهجيات البحث الكمي والتحليلي في مجالات الإدارة الاستراتيجية، التنافسية، واقتصاديات الطيران والفضاء باللغتين العربية والإنجليزية.
+              </p>
+            </div>
+            <button type="button" class="btn btn-gold btn-sm" data-open-contact="research">
+              <span data-i18n="asymLeadBtn">تعاون بحثي أو أكاديمي</span>
+              <span class="dir-arrow" aria-hidden="true">←</span>
+            </button>
+          </div>
+
+          <div class="asym-mini-card">
+            <div class="asym-mini-icon" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"></path>
+              </svg>
+            </div>
+            <h4 data-i18n="asym1Title">اقتصاديات الطيران والنقل الجوي</h4>
+            <p data-i18n="asym1Desc">خبرة متراكمة في هيكلة النقل الجوي ومعايير اتحاد النقل الجوي الدولي (IATA).</p>
+          </div>
+
+          <div class="asym-mini-card">
+            <div class="asym-mini-icon" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M3 3v18h18"></path>
+                <path d="M18.7 8l-5.1 5.2-2.8-2.7L7 14.3"></path>
+              </svg>
+            </div>
+            <h4 data-i18n="asym2Title">دراسات الجدوى وتنمية الإيرادات</h4>
+            <p data-i18n="asym2Desc">إعداد خطط الأعمال، الميزانيات، وتحليل التوجهات لتعظيم العائد الاستثماري.</p>
+          </div>
+
+          <div class="asym-mini-card">
+            <div class="asym-mini-icon" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <circle cx="12" cy="12" r="10"></circle>
+                <path d="M12 6v6l4 2"></path>
+              </svg>
+            </div>
+            <h4 data-i18n="asym3Title">التميز التشغيلي وسير العمل</h4>
+            <p data-i18n="asym3Desc">إعادة هندسة بيئة العمل ورفع كفاءة الفرق متعددة التخصصات في المنشآت الحيوية.</p>
+          </div>
+
+          <div class="asym-mini-card">
+            <div class="asym-mini-icon" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path>
+                <circle cx="9" cy="7" r="4"></circle>
+                <path d="M23 21v-2a4 4 0 0 0-3-3.87"></path>
+              </svg>
+            </div>
+            <h4 data-i18n="asym4Title">المعارض والتدريب التنفيذي</h4>
+            <p data-i18n="asym4Desc">إدارة المعارض والفعاليات الكبرى، وتصميم العروض التقديمية، وإلقاء المحاضرات.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         PAGE 3: FINACE 01–05 NUMBERED ADVISORY & SERVICES SHOWCASE
+         ====================================================================== -->
+    <section id="projects" class="section-dark" data-page="projects">
+      <div class="container">
+        <div class="section-header centered reveal">
+          <div class="section-eyebrow" data-i18n="servicesEyebrow">الخدمات الاستشارية والتخصصية</div>
+          <h2 class="section-title" data-i18n="servicesTitle">خمس مسارات استشارية وتنفيذية لقيادة النمو والاستدامة</h2>
+          <p class="section-subtitle" data-i18n="servicesSubtitle">
+            حلول مصممة للمؤسسات، هيئات الطيران، الشركات، والجهات الأكاديمية بالاعتماد على خبرة قيادية موثقة.
+          </p>
+        </div>
+
+        <div class="showcase-grid reveal">
+          <!-- Card 01 -->
+          <article class="showcase-card">
+            <div class="showcase-media">
+              <img src="https://images.unsplash.com/photo-1774186184398-1cc2da3d029e?fm=jpg&q=60&w=3000&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D" alt="Strategic Planning Boardroom" loading="lazy" />
+              <div class="showcase-media-overlay"></div>
+              <span class="showcase-num">01</span>
+            </div>
+            <div class="showcase-body">
+              <div class="showcase-tag" data-i18n="svc1Tag">التخطيط الاستراتيجي</div>
+              <h3 class="showcase-title" data-i18n="svc1Title">استشارات الأعمال والتميز المؤسسي</h3>
+              <p class="showcase-desc" data-i18n="svc1Desc">صياغة الخطط الاستراتيجية، تحليل التنافسية، وبناء نماذج الاستدامة المؤسسية.</p>
+              <button type="button" class="showcase-action" data-open-detail="svc1">
+                <span data-i18n="viewDetails">استعراض التفاصيل</span>
+                <span class="dir-arrow" aria-hidden="true">←</span>
+              </button>
+            </div>
+          </article>
+
+          <!-- Card 02 -->
+          <article class="showcase-card">
+            <div class="showcase-media">
+              <img src="https://images.unsplash.com/photo-1708546991069-6f615dc28057?fm=jpg&q=60&w=3000&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D" alt="Aviation Wing Sunset" loading="lazy" />
+              <div class="showcase-media-overlay"></div>
+              <span class="showcase-num">02</span>
+            </div>
+            <div class="showcase-body">
+              <div class="showcase-tag" data-i18n="svc2Tag">اقتصاديات الطيران</div>
+              <h3 class="showcase-title" data-i18n="svc2Title">التسويق وتنمية الإيرادات في الطيران</h3>
+              <p class="showcase-desc" data-i18n="svc2Desc">استراتيجيات التسويق المؤسسي، أبحاث الأسواق، وتطوير عوائد النقل الجوي والمطارات.</p>
+              <button type="button" class="showcase-action" data-open-detail="svc2">
+                <span data-i18n="viewDetails">استعراض التفاصيل</span>
+                <span class="dir-arrow" aria-hidden="true">←</span>
+              </button>
+            </div>
+          </article>
+
+          <!-- Card 03 -->
+          <article class="showcase-card">
+            <div class="showcase-media">
+              <img src="https://images.unsplash.com/photo-1591696205602-2f950c417cb9?fm=jpg&q=60&w=3000&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1yZWxhdGVkfDE1fHx8ZW58MHx8fHx8" alt="Financial Investment Analytics" loading="lazy" />
+              <div class="showcase-media-overlay"></div>
+              <span class="showcase-num">03</span>
+            </div>
+            <div class="showcase-body">
+              <div class="showcase-tag" data-i18n="svc3Tag">إدارة الاستثمار</div>
+              <h3 class="showcase-title" data-i18n="svc3Title">دراسات الجدوى وإدارة الاستثمار</h3>
+              <p class="showcase-desc" data-i18n="svc3Desc">تقييم الفرص الاستثمارية، إعداد الميزانيات، وتحليل بيانات الأعمال لاتخاذ القرار.</p>
+              <button type="button" class="showcase-action" data-open-detail="svc3">
+                <span data-i18n="viewDetails">استعراض التفاصيل</span>
+                <span class="dir-arrow" aria-hidden="true">←</span>
+              </button>
+            </div>
+          </article>
+
+          <!-- Card 04 -->
+          <article class="showcase-card">
+            <div class="showcase-media">
+              <img src="https://images.unsplash.com/photo-1762801156780-dec274643407?fm=jpg&q=60&w=3000&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D" alt="Modern Airport Terminal Ceiling" loading="lazy" />
+              <div class="showcase-media-overlay"></div>
+              <span class="showcase-num">04</span>
+            </div>
+            <div class="showcase-body">
+              <div class="showcase-tag" data-i18n="svc4Tag">جودة الخدمات</div>
+              <h3 class="showcase-title" data-i18n="svc4Title">تطوير الجودة في البيئات الحساسة</h3>
+              <p class="showcase-desc" data-i18n="svc4Desc">تحسين سير العمل ورفع معايير الخدمة التشغيلية في المنشآت الحيوية والمطارات.</p>
+              <button type="button" class="showcase-action" data-open-detail="svc4">
+                <span data-i18n="viewDetails">استعراض التفاصيل</span>
+                <span class="dir-arrow" aria-hidden="true">←</span>
+              </button>
+            </div>
+          </article>
+
+          <!-- Card 05 -->
+          <article class="showcase-card">
+            <div class="showcase-media">
+              <img src="https://images.unsplash.com/photo-1764471444363-e6dc0f9773bc?fm=jpg&q=60&w=3000&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D" alt="Executive Auditorium Hall" loading="lazy" />
+              <div class="showcase-media-overlay"></div>
+              <span class="showcase-num">05</span>
+            </div>
+            <div class="showcase-body">
+              <div class="showcase-tag" data-i18n="svc5Tag">التدريب والفعاليات</div>
+              <h3 class="showcase-title" data-i18n="svc5Title">التدريب التنفيذي وإدارة المعارض</h3>
+              <p class="showcase-desc" data-i18n="svc5Desc">تقديم المحاضرات والبرامج التدريبية، تخطيط الفعاليات، والاستشارات البحثية.</p>
+              <button type="button" class="showcase-action" data-open-detail="svc5">
+                <span data-i18n="viewDetails">استعراض التفاصيل</span>
+                <span class="dir-arrow" aria-hidden="true">←</span>
+              </button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         PAGE 4: EXECUTIVE EXPERIENCE & ACADEMIC CREDENTIALS
+         ====================================================================== -->
+    <section id="experience" class="section-cream" data-page="experience">
+      <div class="container">
+        <div class="section-header reveal">
+          <div class="section-eyebrow" data-i18n="expEyebrow">المسيرة القيادية والمؤهلات الأكاديمية</div>
+          <h2 class="section-title" data-i18n="expTitle">سجل تنفيذي في الطيران المدني مدعوم بتأهيل أكاديمي دولي</h2>
+          <p class="section-subtitle" data-i18n="expSubtitle">
+            تدرج قيادي في الهيئة العامة للطيران المدني والأرصاد (CAMA) بالتوازي مع مسار أكاديمي متواصل من المحاسبة وحتى الدكتوراه.
+          </p>
+        </div>
+
+        <div class="exp-edu-grid">
+          <!-- Work Experience Timeline -->
+          <div class="timeline reveal">
+            <article class="timeline-card">
+              <div class="timeline-meta">
+                <span class="timeline-period" data-i18n="exp1Period">مارس 2021 – الحاضر (5 سنوات و9 أشهر+)</span>
+                <span class="timeline-status" data-i18n="exp1Status">المنصب الحالي</span>
+              </div>
+              <h3 class="timeline-role" data-i18n="exp1Role">مدير عام التسويق والاستثمار</h3>
+              <div class="timeline-org" data-i18n="exp1Org">الهيئة العامة للطيران المدني والأرصاد (CAMA) · دوام كامل · اليمن</div>
+              <p class="timeline-desc" data-i18n="exp1Desc">
+                قيادة الاستراتيجيات التسويقية والاستثمارية للهيئة، إدارة الفرص الاستثمارية والشراكات، استشارات الاستدامة، وتوجيه فرق العمل متعددة التخصصات لتنمية الموارد وتعزيز التنافسية.
+              </p>
+            </article>
+
+            <article class="timeline-card">
+              <div class="timeline-meta">
+                <span class="timeline-period" data-i18n="exp2Period">نوفمبر 2012 – مارس 2021 (8 سنوات و5 أشهر)</span>
+              </div>
+              <h3 class="timeline-role" data-i18n="exp2Role">مدير التسويق وتنمية الإيرادات</h3>
+              <div class="timeline-org" data-i18n="exp2Org">الهيئة العامة للطيران المدني والأرصاد (CAMA) · صنعاء، اليمن</div>
+              <p class="timeline-desc" data-i18n="exp2Desc">
+                إدارة خطط التسويق وتنمية الإيرادات، بحث الأسواق وتحليل التوجهات، تنسيق المعارض والفعاليات المؤسسية، والالتزام بمعايير اتحاد النقل الجوي الدولي (IATA) وتحسين سير العمل.
+              </p>
+            </article>
+
+            <article class="timeline-card">
+              <div class="timeline-meta">
+                <span class="timeline-period" data-i18n="exp3Period">أكثر من ربع قرن (+25 عاماً)</span>
+              </div>
+              <h3 class="timeline-role" data-i18n="exp3Role">مسيرة ممتدة في قطاع النقل الجوي والطيران</h3>
+              <div class="timeline-org" data-i18n="exp3Org">قطاع الطيران المدني · الجمهورية اليمنية</div>
+              <p class="timeline-desc" data-i18n="exp3Desc">
+                بداية ميدانية راسخة في عمليات النقل الجوي تطورت استراتيجياً عبر عقود لتشمل التخطيط الاستراتيجي، جودة الخدمات، التسويق، وإدارة الاستثمار في بيئات الطيران عالية الحساسية.
+              </p>
+            </article>
+          </div>
+
+          <!-- Academic Credentials Inset Dark Panel -->
+          <aside class="inset-dark-panel reveal">
+            <h3 data-i18n="eduHeading">المؤهلات العلمية والمسار الأكاديمي</h3>
+            <div class="edu-list">
+              <div class="edu-item">
+                <div class="edu-year">Oct 2022 – Oct 2026</div>
+                <div class="edu-degree" data-i18n="edu1Degree">دكتوراه في إدارة الأعمال (PhD of Business Administration)</div>
+                <div class="edu-school" data-i18n="edu1School">جامعة صنعاء (Sana'a University)</div>
+              </div>
+
+              <div class="edu-item">
+                <div class="edu-year">Mar 2022 – Dec 2025</div>
+                <div class="edu-degree" data-i18n="edu2Degree">باحث دكتوراه — مركز إدارة الأعمال (الإدارة والعمليات)</div>
+                <div class="edu-school" data-i18n="edu2School">جامعة صنعاء (Sana'a University)</div>
+              </div>
+
+              <div class="edu-item">
+                <div class="edu-year">2018 – Sep 2022 · MM01</div>
+                <div class="edu-degree" data-i18n="edu3Degree">ماجستير في الإدارة (Master of Management, MM)</div>
+                <div class="edu-school" data-i18n="edu3School">كلية ماستريخت للإدارة (Maastricht School of Management)</div>
+              </div>
+
+              <div class="edu-item">
+                <div class="edu-year">Jan 2018 – Sep 2022</div>
+                <div class="edu-degree" data-i18n="edu4Degree">ماجستير إدارة الأعمال (MBA)</div>
+                <div class="edu-school" data-i18n="edu4School">جامعة صنعاء — التخطيط الاستراتيجي، إدارة الطيران، التنمية المستدامة</div>
+              </div>
+
+              <div class="edu-item">
+                <div class="edu-year">2000 – 2004</div>
+                <div class="edu-degree" data-i18n="edu5Degree">بكالوريوس التجارة — تخصص المحاسبة</div>
+                <div class="edu-school" data-i18n="edu5School">جامعة صنعاء (Sana'a University)</div>
+              </div>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         PAGE 5: FINACE 6-COL CAPABILITIES STRIP + FILTERABLE SKILLS MATRIX
+         ====================================================================== -->
+    <section id="skills" class="section-dark" data-page="skills">
+      <div class="container">
+        <div class="section-header reveal">
+          <div class="section-eyebrow" data-i18n="skillsEyebrow">منظومة الكفاءات والمهارات</div>
+          <h2 class="section-title" data-i18n="skillsTitle">قدرات قيادية واستشارية متكاملة في الإدارة والطيران</h2>
+          <p class="section-subtitle" data-i18n="skillsSubtitle">
+            مجموعة المهارات الموثقة عبر الخبرات التنفيذية في CAMA والدراسات العليا في كلية ماستريخت وجامعة صنعاء.
+          </p>
+        </div>
+
+        <!-- Finace 6-Column Capabilities Strip -->
+        <div class="capabilities-strip reveal">
+          <div class="capability-item">
+            <div class="capability-icon" aria-hidden="true">
+              <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <circle cx="12" cy="12" r="10"></circle>
+                <polygon points="16.24 7.76 14.12 14.12 7.76 16.24 9.88 9.88 16.24 7.76"></polygon>
+              </svg>
+            </div>
+            <span class="capability-label" data-i18n="cap1">التخطيط الاستراتيجي</span>
+          </div>
+
+          <div class="capability-item">
+            <div class="capability-icon" aria-hidden="true">
+              <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"></path>
+              </svg>
+            </div>
+            <span class="capability-label" data-i18n="cap2">إدارة الاستثمار</span>
+          </div>
+
+          <div class="capability-item">
+            <div class="capability-icon" aria-hidden="true">
+              <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M22 2L11 13"></path>
+                <path d="M22 2l-7 20-4-9-9-4 20-7z"></path>
+              </svg>
+            </div>
+            <span class="capability-label" data-i18n="cap3">الطيران المدني وIATA</span>
+          </div>
+
+          <div class="capability-item">
+            <div class="capability-icon" aria-hidden="true">
+              <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"></path>
+                <path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"></path>
+              </svg>
+            </div>
+            <span class="capability-label" data-i18n="cap4">البحث والكتابة العلمية</span>
+          </div>
+
+          <div class="capability-item">
+            <div class="capability-icon" aria-hidden="true">
+              <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+              </svg>
+            </div>
+            <span class="capability-label" data-i18n="cap5">الاستدامة المؤسسية</span>
+          </div>
+
+          <div class="capability-item">
+            <div class="capability-icon" aria-hidden="true">
+              <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <rect x="3" y="4" width="18" height="18" rx="2"></rect>
+                <line x1="16" y1="2" x2="16" y2="6"></line>
+                <line x1="8" y1="2" x2="8" y2="6"></line>
+                <line x1="3" y1="10" x2="21" y2="10"></line>
+              </svg>
+            </div>
+            <span class="capability-label" data-i18n="cap6">إدارة المعارض والفعاليات</span>
+          </div>
+        </div>
+
+        <!-- Filter Tabs -->
+        <div class="skills-tabs reveal" role="tablist" aria-label="Skill Categories">
+          <button type="button" class="tab-btn active" data-skill-filter="all" data-i18n="tabAll">جميع المهارات</button>
+          <button type="button" class="tab-btn" data-skill-filter="strategy" data-i18n="tabStrategy">الاستراتيجية والاستثمار</button>
+          <button type="button" class="tab-btn" data-skill-filter="aviation" data-i18n="tabAviation">الطيران والعمليات</button>
+          <button type="button" class="tab-btn" data-skill-filter="marketing" data-i18n="tabMarketing">التسويق والمعارض</button>
+          <button type="button" class="tab-btn" data-skill-filter="research" data-i18n="tabResearch">الاستدامة والبحث العلمي</button>
+        </div>
+
+        <!-- Skills Cloud (Rendered cleanly from verified bilingual array) -->
+        <div class="skills-cloud reveal" id="skillsCloud"></div>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         PAGE 6: FINACE CONVERSION BANNER (WARM CREAM)
+         ====================================================================== -->
+    <section id="contact" class="section-cream" data-page="contact">
+      <div class="container">
+        <div class="cta-banner reveal">
+          <div class="cta-visual">
+            <img src="https://images.unsplash.com/photo-1790001030083-6b1c070749b1?fm=jpg&q=60&w=3000&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D" alt="Executive Corporate Architecture" loading="lazy" />
+          </div>
+
+          <div class="cta-content">
+            <h3 data-i18n="ctaHeading">ارتقِ باستراتيجية مؤسستك مع <span>استشارات تنفيذية موثوقة</span></h3>
+            <ul class="cta-checklist">
+              <li>
+                <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                <span data-i18n="ctaCheck1">تخطيط استراتيجي وبناء خطط الأعمال</span>
+              </li>
+              <li>
+                <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                <span data-i18n="ctaCheck2">دراسات جدوى وإدارة الاستثمار في الطيران</span>
+              </li>
+              <li>
+                <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                <span data-i18n="ctaCheck3">تدريب تنفيذي ومحاضرات متخصصة</span>
+              </li>
+              <li>
+                <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                <span data-i18n="ctaCheck4">تعاون بحثي وأكاديمي (Scopus &amp; SDGs)</span>
+              </li>
+            </ul>
+          </div>
+
+          <div class="cta-actions">
+            <button type="button" class="btn btn-gold" data-open-contact="strategic">
+              <span data-i18n="ctaBtnModal">ابدأ التواصل الآن</span>
+              <span class="dir-arrow" aria-hidden="true">←</span>
+            </button>
+            <a href="https://www.linkedin.com/in/dr-ashraf-shenaif-4181871b8/" target="_blank" rel="noopener noreferrer" class="btn btn-outline-light" data-i18n="ctaBtnLinkedin">
+              الملف على LinkedIn
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ========================================================================
+       FOOTER (DUAL CONTACT CARDS: WHATSAPP + EMAIL)
+       ======================================================================== -->
+  <footer class="site-footer" data-page="contact">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div class="brand">
+            <span class="brand-monogram">AS</span>
+            <span class="brand-text">
+              <span class="brand-name" data-i18n="brandName">د. أشرف شنيف</span>
+              <span class="brand-role" data-i18n="footerRole">مستشار استراتيجي وتسويقي واستثماري</span>
+            </span>
+          </div>
+          <p class="footer-bio" data-i18n="footerBio">
+            دكتوراه في إدارة الأعمال، ومدير عام التسويق والاستثمار في الهيئة العامة للطيران المدني والأرصاد (CAMA) — صنعاء، الجمهورية اليمنية.
+          </p>
+        </div>
+
+        <div>
+          <h4 class="footer-heading" data-i18n="footerLinksTitle">روابط سريعة</h4>
+          <nav class="footer-links" aria-label="Footer Links">
+            <a href="#home" data-i18n="navHome" data-page-target="home">الرئيسية</a>
+            <a href="#focus" data-i18n="navFocus" data-page-target="focus">مجالات التركيز</a>
+            <a href="#projects" data-i18n="navProjects" data-page-target="projects">الخدمات الاستشارية</a>
+            <a href="#experience" data-i18n="navExperience" data-page-target="experience">المسيرة والمؤهلات</a>
+            <a href="#skills" data-i18n="navSkills" data-page-target="skills">المهارات</a>
+          </nav>
+        </div>
+
+        <div>
+          <h4 class="footer-heading" data-i18n="footerContactTitle">قنوات التواصل المباشر</h4>
+          <div class="footer-contact-cards">
+            <a href="#contact" id="footerWhatsappLink" class="footer-contact-item" data-open-contact="general">
+              <span class="footer-contact-icon" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"></path>
+                </svg>
+              </span>
+              <span>
+                <span class="footer-contact-label" data-i18n="whatsappLabel">واتساب مباشر (WhatsApp)</span>
+                <span class="footer-contact-value" id="footerWhatsappDisplay"></span>
+              </span>
+            </a>
+
+            <a href="#contact" id="footerEmailLink" class="footer-contact-item" data-open-contact="general">
+              <span class="footer-contact-icon" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+                  <polyline points="22,6 12,13 2,6"></polyline>
+                </svg>
+              </span>
+              <span>
+                <span class="footer-contact-label" data-i18n="emailLabel">البريد الإلكتروني (Email)</span>
+                <span class="footer-contact-value" id="footerEmailDisplay"></span>
+              </span>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span data-i18n="footerCopy">© 2026 د. أشرف شنيف (Dr. Ashraf Shenaif). جميع الحقوق محفوظة.</span>
+        <span data-i18n="footerLocation">صنعاء، الجمهورية اليمنية · قطاع الطيران المدني والاستشارات</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ========================================================================
+       MOBILE APP-STYLE FIXED BOTTOM NAVBAR (<= 860px)
+       ======================================================================== -->
+  <nav class="mobile-bottom-nav" id="mobileBottomNav" aria-label="Mobile Navigation">
+    <button type="button" class="mobile-nav-btn active" data-mobile-page="home">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"></path><polyline points="9 22 9 12 15 12 15 22"></polyline></svg>
+      <span data-i18n="mobHome">الرئيسية</span>
+    </button>
+
+    <button type="button" class="mobile-nav-btn" data-mobile-page="focus">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><circle cx="12" cy="12" r="3"></circle></svg>
+      <span data-i18n="mobFocus">التركيز</span>
+    </button>
+
+    <button type="button" class="mobile-nav-btn" data-mobile-page="projects">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polygon points="12 2 2 7 12 12 22 7 12 2"></polygon><polyline points="2 17 12 22 22 17"></polyline><polyline points="2 12 12 17 22 12"></polyline></svg>
+      <span data-i18n="mobProjects">الاستشارات</span>
+    </button>
+
+    <button type="button" class="mobile-nav-btn" data-mobile-page="experience">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="2" y="7" width="20" height="14" rx="2"></rect><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"></path></svg>
+      <span data-i18n="mobExperience">المسيرة</span>
+    </button>
+
+    <button type="button" class="mobile-nav-btn" data-mobile-page="skills">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"></polyline></svg>
+      <span data-i18n="mobSkills">المهارات</span>
+    </button>
+
+    <button type="button" class="mobile-nav-btn" data-mobile-page="contact">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
+      <span data-i18n="mobContact">التواصل</span>
+    </button>
+  </nav>
+
+  <!-- ========================================================================
+       MODAL 1: ADVISORY / SERVICE DETAIL MODAL
+       ======================================================================== -->
+  <div class="modal-overlay" id="detailModal" role="dialog" aria-modal="true" aria-labelledby="detailModalTitle">
+    <div class="modal-dialog">
+      <div class="modal-header">
+        <div>
+          <span class="detail-tag" id="detailModalTag"></span>
+          <h3 class="modal-title" id="detailModalTitle"></h3>
+        </div>
+        <button type="button" class="modal-close" data-close-modal="detailModal" aria-label="Close">&times;</button>
+      </div>
+
+      <p class="detail-desc" id="detailModalDesc"></p>
+
+      <ul class="detail-deliverables" id="detailModalList"></ul>
+
+      <button type="button" class="btn btn-gold" id="detailRequestBtn" style="width: 100%;">
+        <span data-i18n="detailCta">طلب استشارة في هذا المسار</span>
+        <span class="dir-arrow" aria-hidden="true">←</span>
+      </button>
+    </div>
+  </div>
+
+  <!-- ========================================================================
+       MODAL 2: UNIFIED DUAL CONTACT MODAL (WHATSAPP + EMAIL)
+       ======================================================================== -->
+  <div class="modal-overlay" id="contactModal" role="dialog" aria-modal="true" aria-labelledby="contactModalTitle">
+    <div class="modal-dialog">
+      <div class="modal-header">
+        <div>
+          <h3 class="modal-title" id="contactModalTitle" data-i18n="modalTitle">التواصل المباشر مع د. أشرف شنيف</h3>
+        </div>
+        <button type="button" class="modal-close" data-close-modal="contactModal" aria-label="Close">&times;</button>
+      </div>
+
+      <span class="inquiry-label" data-i18n="inquiryTypeLabel">اختر نوع الاستفسار لتعبئة الرسالة تلقائياً:</span>
+      <div class="inquiry-pills" id="inquiryPills">
+        <button type="button" class="pill-option active" data-inquiry="strategic" data-i18n="inqStrategic">استشارة استراتيجية واستثمارية</button>
+        <button type="button" class="pill-option" data-inquiry="aviation" data-i18n="inqAviation">استشارات الطيران والتسويق</button>
+        <button type="button" class="pill-option" data-inquiry="training" data-i18n="inqTraining">تدريب تنفيذي ومحاضرات</button>
+        <button type="button" class="pill-option" data-inquiry="research" data-i18n="inqResearch">تعاون بحثي وأكاديمي</button>
+        <button type="button" class="pill-option" data-inquiry="general" data-i18n="inqGeneral">تواصل عام</button>
+      </div>
+
+      <div class="form-row">
+        <div>
+          <input type="text" id="senderName" class="form-control" data-i18n-placeholder="phName" placeholder="الاسم الكامل / المسمى الوظيفي" />
+        </div>
+        <div>
+          <input type="text" id="senderOrg" class="form-control" data-i18n-placeholder="phOrg" placeholder="الجهة / المؤسسة" />
+        </div>
+      </div>
+
+      <div class="form-group">
+        <textarea id="contactMessage" class="form-control" aria-label="Message"></textarea>
+      </div>
+
+      <div class="modal-send-actions">
+        <a href="#" id="sendWhatsappBtn" target="_blank" rel="noopener noreferrer" class="btn btn-whatsapp">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"></path>
+          </svg>
+          <span data-i18n="sendWhatsapp">إرسال عبر واتساب</span>
+        </a>
+
+        <a href="#" id="sendEmailBtn" class="btn btn-email">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+            <polyline points="22,6 12,13 2,6"></polyline>
+          </svg>
+          <span data-i18n="sendEmail">إرسال عبر البريد الإلكتروني</span>
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- ========================================================================
+       APPLICATION SCRIPT (i18n, CONTACT_CONFIG, SKILLS, MODALS, MOBILE PAGES)
+       ======================================================================== -->
+  <script>
+    (() => {
+      "use strict";
+
+      /* ----------------------------------------------------------------------
+         1. CLIENT CONFIGURATION (PLACEHOLDERS CLEARLY LABELED)
+         ---------------------------------------------------------------------- */
+      const CONTACT_CONFIG = {
+        whatsappNumber: "967700000000", // PLACEHOLDER: Replace with verified WhatsApp number (country code + number, no '+')
+        whatsappDisplay: "+967 7XX XXX XXX (Placeholder)", // PLACEHOLDER: Replace with real display number
+        email: "contact@dr-ashraf-shenaif.placeholder", // PLACEHOLDER: Replace with verified email address
+        portraitSrc: "ashraf.jpg" // OPTIONAL: Paste verified portrait image URL here; empty renders clean 4:5 monogram frame
+      };
+
+      /* ----------------------------------------------------------------------
+         2. BILINGUAL i18n DICTIONARY (ARABIC DEFAULT + ENGLISH)
+         ---------------------------------------------------------------------- */
+      const i18n = {
+        ar: {
+          pageTitle: "د. أشرف شنيف | مستشار استراتيجي وتسويقي واستثماري — اقتصاديات الطيران",
+          langToggle: "EN",
+          brandName: "د. أشرف شنيف",
+          brandRole: "اقتصاديات الطيران والاستثمار",
+          navHome: "الرئيسية",
+          navFocus: "مجالات التركيز",
+          navProjects: "الخدمات الاستشارية",
+          navExperience: "المسيرة والمؤهلات",
+          navSkills: "المهارات",
+          navContact: "التواصل",
+          navCta: "طلب استشارة",
+
+          heroBadge: "دكتوراه في إدارة الأعمال | الهيئة العامة للطيران المدني والأرصاد (CAMA)",
+          heroTitle: 'قيادة <span class="accent">الاستثمار والتسويق</span> في قطاع الطيران المدني برؤية بحثية مستدامة',
+          heroSubtitle: "أكثر من ربع قرن من الخبرة الميدانية والقيادية في النقل الجوي والطيران المدني؛ نمزج بين صرامة البحث العلمي المحكّم وفق معايير Scopus وواقع الممارسة التنفيذية لتعظيم العائد الاستثماري والتميز المؤسسي.",
+          heroLocation: "صنعاء، الجمهورية اليمنية",
+          heroAffil: "جامعة صنعاء & كلية ماستريخت للإدارة (MSM)",
+          heroBtnPrimary: "تواصل واستشارات تنفيذية",
+          heroBtnSecondary: "استكشف المجالات الاستشارية",
+          portraitHint: "إطار الصورة التنفيذية (4:5) — أضف رابط الصورة في PORTRAIT_SRC",
+          portraitName: "د. أشرف شنيف",
+          portraitTitle: "مدير عام التسويق والاستثمار — CAMA",
+          floatingBadgeLabel: "عاماً من الخبرة في قطاع الطيران والاستثمار",
+
+          pillar1Title: "إدارة الاستثمار والطيران المدني",
+          pillar1Desc: "تطوير الفرص الاستثمارية وتنمية الإيرادات في قطاع الطيران المدني وفق دراسات جدوى دقيقة.",
+          pillar2Title: "الاستدامة المؤسسية والتخطيط الاستراتيجي",
+          pillar2Desc: "بناء استراتيجيات الميزة التنافسية وربط جودة الخدمات بأهداف التنمية المستدامة (SDGs).",
+          pillar3Title: "البحث العلمي والنشر في Scopus",
+          pillar3Desc: "إنتاج أبحاث محكمة باللغتين العربية والإنجليزية في علوم الإدارة، الطيران، والفضاء.",
+
+          kpi1Label: "عاماً في قطاع الطيران والنقل الجوي",
+          kpi2Label: "عاماً في قيادة التسويق والاستثمار بـ CAMA",
+          kpi3Label: "درجات ومسارات أكاديمية عليا وبحثية",
+          kpi4Label: "مهارة قيادية واستثمارية معتمدة",
+
+          focusEyebrow: "الرؤية المهنية ومجالات التركيز",
+          focusTitle: "توازن دقيق بين واقع الممارسة الميدانية ورصانة البحث العلمي",
+          focusSubtitle: "رحلة مهنية بدأت من النقل الجوي وتطورت استراتيجياً لتشمل التسويق، تنمية الإيرادات، وإدارة الاستثمار في الطيران المدني.",
+          aboutQuote: '"أؤمن بأن الإدارة الحديثة هي مزيج دقيق بين واقع الممارسة الميدانية ورصانة البحث العلمي."',
+          aboutP1: "على مدى أكثر من ربع قرن من العمل في قطاع الطيران، خضت رحلة مهنية ثرية بدأت من النقل الجوي وتطورت استراتيجياً لتشمل مجالات التسويق وإدارة الاستثمار في الهيئة العامة للطيران المدني والأرصاد (CAMA).",
+          aboutP2: "بصفتي أكاديمياً حاصلاً على درجة الدكتوراه في إدارة الأعمال، أكرس جهودي لربط مفاهيم الميزة التنافسية وجودة الخدمات بمتطلبات التنمية المستدامة (SDGs)، وقد تُوّج هذا الشغف بنشر أبحاث تخصصية باللغتين العربية والإنجليزية في مجلات علمية محكمة وفق معايير Scopus تغطي علوم الإدارة، الطيران، والفضاء.",
+
+          expertiseHeading: "مجالات التركيز والخبرة الأساسية",
+          expCore1Title: "استراتيجيات الاستدامة المؤسسية والتميز الإداري",
+          expCore1Desc: "تصميم أطر حوكمة واستدامة تربط الأداء المؤسسي بأهداف التنمية المستدامة والميزة التنافسية.",
+          expCore2Title: "إدارة الاستثمار والتسويق في قطاع الطيران المدني",
+          expCore2Desc: "تنمية الإيرادات غير الملاحية، دراسة الفرص الاستثمارية، وإدارة المعارض والاتصالات الاستراتيجية.",
+          expCore3Title: "تطوير جودة الخدمات في بيئات العمل عالية الحساسية",
+          expCore3Desc: "تحسين سير العمل ورفع جودة الخدمة وفق معايير النقل الجوي الدولي (IATA) وبيئات الطيران الدقيقة.",
+
+          asymLeadBadge: "الركيزة الأكاديمية والبحثية",
+          asymLeadTitle: "جسر بين اقتصاديات الطيران والنشر العلمي العالمي (Scopus)",
+          asymLeadDesc: "دمج الممارسة التنفيذية في الطيران المدني مع منهجيات البحث الكمي والتحليلي في مجالات الإدارة الاستراتيجية، التنافسية، واقتصاديات الطيران والفضاء باللغتين العربية والإنجليزية.",
+          asymLeadBtn: "تعاون بحثي أو أكاديمي",
+          asym1Title: "اقتصاديات الطيران والنقل الجوي",
+          asym1Desc: "خبرة متراكمة في هيكلة النقل الجوي ومعايير اتحاد النقل الجوي الدولي (IATA).",
+          asym2Title: "دراسات الجدوى وتنمية الإيرادات",
+          asym2Desc: "إعداد خطط الأعمال، الميزانيات، وتحليل التوجهات لتعظيم العائد الاستثماري.",
+          asym3Title: "التميز التشغيلي وسير العمل",
+          asym3Desc: "إعادة هندسة بيئة العمل ورفع كفاءة الفرق متعددة التخصصات في المنشآت الحيوية.",
+          asym4Title: "المعارض والتدريب التنفيذي",
+          asym4Desc: "إدارة المعارض والفعاليات الكبرى، وتصميم العروض التقديمية، وإلقاء المحاضرات.",
+
+          servicesEyebrow: "الخدمات الاستشارية والتخصصية",
+          servicesTitle: "خمس مسارات استشارية وتنفيذية لقيادة النمو والاستدامة",
+          servicesSubtitle: "حلول مصممة للمؤسسات، هيئات الطيران، الشركات، والجهات الأكاديمية بالاعتماد على خبرة قيادية موثقة.",
+
+          svc1Tag: "التخطيط الاستراتيجي",
+          svc1Title: "استشارات الأعمال والتميز المؤسسي",
+          svc1Desc: "صياغة الخطط الاستراتيجية، تحليل التنافسية، وبناء نماذج الاستدامة المؤسسية.",
+          svc2Tag: "اقتصاديات الطيران",
+          svc2Title: "التسويق وتنمية الإيرادات في الطيران",
+          svc2Desc: "استراتيجيات التسويق المؤسسي، أبحاث الأسواق، وتطوير عوائد النقل الجوي والمطارات.",
+          svc3Tag: "إدارة الاستثمار",
+          svc3Title: "دراسات الجدوى وإدارة الاستثمار",
+          svc3Desc: "تقييم الفرص الاستثمارية، إعداد الميزانيات، وتحليل بيانات الأعمال لاتخاذ القرار.",
+          svc4Tag: "جودة الخدمات",
+          svc4Title: "تطوير الجودة في البيئات الحساسة",
+          svc4Desc: "تحسين سير العمل ورفع معايير الخدمة التشغيلية في المنشآت الحيوية والمطارات.",
+          svc5Tag: "التدريب والفعاليات",
+          svc5Title: "التدريب التنفيذي وإدارة المعارض",
+          svc5Desc: "تقديم المحاضرات والبرامج التدريبية، تخطيط الفعاليات، والاستشارات البحثية.",
+          viewDetails: "استعراض التفاصيل",
+
+          expEyebrow: "المسيرة القيادية والمؤهلات الأكاديمية",
+          expTitle: "سجل تنفيذي في الطيران المدني مدعوم بتأهيل أكاديمي دولي",
+          expSubtitle: "تدرج قيادي في الهيئة العامة للطيران المدني والأرصاد (CAMA) بالتوازي مع مسار أكاديمي متواصل من المحاسبة وحتى الدكتوراه.",
+
+          exp1Period: "مارس 2021 – الحاضر (5 سنوات و9 أشهر+)",
+          exp1Status: "المنصب الحالي",
+          exp1Role: "مدير عام التسويق والاستثمار",
+          exp1Org: "الهيئة العامة للطيران المدني والأرصاد (CAMA) · دوام كامل · اليمن",
+          exp1Desc: "قيادة الاستراتيجيات التسويقية والاستثمارية للهيئة، إدارة الفرص الاستثمارية والشراكات، استشارات الاستدامة، وتوجيه فرق العمل متعددة التخصصات لتنمية الموارد وتعزيز التنافسية.",
+
+          exp2Period: "نوفمبر 2012 – مارس 2021 (8 سنوات و5 أشهر)",
+          exp2Role: "مدير التسويق وتنمية الإيرادات",
+          exp2Org: "الهيئة العامة للطيران المدني والأرصاد (CAMA) · صنعاء، اليمن",
+          exp2Desc: "إدارة خطط التسويق وتنمية الإيرادات، بحث الأسواق وتحليل التوجهات، تنسيق المعارض والفعاليات المؤسسية، والالتزام بمعايير اتحاد النقل الجوي الدولي (IATA) وتحسين سير العمل.",
+
+          exp3Period: "أكثر من ربع قرن (+25 عاماً)",
+          exp3Role: "مسيرة ممتدة في قطاع النقل الجوي والطيران",
+          exp3Org: "قطاع الطيران المدني · الجمهورية اليمنية",
+          exp3Desc: "بداية ميدانية راسخة في عمليات النقل الجوي تطورت استراتيجياً عبر عقود لتشمل التخطيط الاستراتيجي، جودة الخدمات، التسويق، وإدارة الاستثمار في بيئات الطيران عالية الحساسية.",
+
+          eduHeading: "المؤهلات العلمية والمسار الأكاديمي",
+          edu1Degree: "دكتوراه في إدارة الأعمال (PhD of Business Administration)",
+          edu1School: "جامعة صنعاء (Sana'a University)",
+          edu2Degree: "باحث دكتوراه — مركز إدارة الأعمال (الإدارة والعمليات)",
+          edu2School: "جامعة صنعاء (Sana'a University)",
+          edu3Degree: "ماجستير في الإدارة (Master of Management, MM)",
+          edu3School: "كلية ماستريخت للإدارة (Maastricht School of Management)",
+          edu4Degree: "ماجستير إدارة الأعمال (MBA)",
+          edu4School: "جامعة صنعاء — التخطيط الاستراتيجي، إدارة الطيران، التنمية المستدامة",
+          edu5Degree: "بكالوريوس التجارة — تخصص المحاسبة",
+          edu5School: "جامعة صنعاء (Sana'a University)",
+
+          skillsEyebrow: "منظومة الكفاءات والمهارات",
+          skillsTitle: "قدرات قيادية واستشارية متكاملة في الإدارة والطيران",
+          skillsSubtitle: "مجموعة المهارات الموثقة عبر الخبرات التنفيذية في CAMA والدراسات العليا في كلية ماستريخت وجامعة صنعاء.",
+          cap1: "التخطيط الاستراتيجي",
+          cap2: "إدارة الاستثمار",
+          cap3: "الطيران المدني وIATA",
+          cap4: "البحث والكتابة العلمية",
+          cap5: "الاستدامة المؤسسية",
+          cap6: "إدارة المعارض والفعاليات",
+          tabAll: "جميع المهارات",
+          tabStrategy: "الاستراتيجية والاستثمار",
+          tabAviation: "الطيران والعمليات",
+          tabMarketing: "التسويق والمعارض",
+          tabResearch: "الاستدامة والبحث العلمي",
+
+          ctaHeading: 'ارتقِ باستراتيجية مؤسستك مع <span>استشارات تنفيذية موثوقة</span>',
+          ctaCheck1: "تخطيط استراتيجي وبناء خطط الأعمال",
+          ctaCheck2: "دراسات جدوى وإدارة الاستثمار في الطيران",
+          ctaCheck3: "تدريب تنفيذي ومحاضرات متخصصة",
+          ctaCheck4: "تعاون بحثي وأكاديمي (Scopus & SDGs)",
+          ctaBtnModal: "ابدأ التواصل الآن",
+          ctaBtnLinkedin: "الملف على LinkedIn",
+
+          footerRole: "مستشار استراتيجي وتسويقي واستثماري",
+          footerBio: "دكتوراه في إدارة الأعمال، ومدير عام التسويق والاستثمار في الهيئة العامة للطيران المدني والأرصاد (CAMA) — صنعاء، الجمهورية اليمنية.",
+          footerLinksTitle: "روابط سريعة",
+          footerContactTitle: "قنوات التواصل المباشر",
+          whatsappLabel: "واتساب مباشر (WhatsApp)",
+          emailLabel: "البريد الإلكتروني (Email)",
+          footerCopy: "© 2026 د. أشرف شنيف (Dr. Ashraf Shenaif). جميع الحقوق محفوظة.",
+          footerLocation: "صنعاء، الجمهورية اليمنية · قطاع الطيران المدني والاستشارات",
+
+          mobHome: "الرئيسية",
+          mobFocus: "التركيز",
+          mobProjects: "الاستشارات",
+          mobExperience: "المسيرة",
+          mobSkills: "المهارات",
+          mobContact: "التواصل",
+
+          detailCta: "طلب استشارة في هذا المسار",
+          modalTitle: "التواصل المباشر مع د. أشرف شنيف",
+          inquiryTypeLabel: "اختر نوع الاستفسار لتعبئة الرسالة تلقائياً:",
+          inqStrategic: "استشارة استراتيجية واستثمارية",
+          inqAviation: "استشارات الطيران والتسويق",
+          inqTraining: "تدريب تنفيذي ومحاضرات",
+          inqResearch: "تعاون بحثي وأكاديمي",
+          inqGeneral: "تواصل عام",
+          phName: "الاسم الكامل / المسمى الوظيفي",
+          phOrg: "الجهة / المؤسسة",
+          sendWhatsapp: "إرسال عبر واتساب",
+          sendEmail: "إرسال عبر البريد الإلكتروني",
+          emailSubjectPrefix: "تواصل تنفيذي مع د. أشرف شنيف:"
+        },
+
+        en: {
+          pageTitle: "Dr. Ashraf Shenaif | Strategic, Marketing & Investment Advisor — Aviation Economics",
+          langToggle: "عربي",
+          brandName: "Dr. Ashraf Shenaif",
+          brandRole: "Aviation Economics & Investment",
+          navHome: "Home",
+          navFocus: "Focus Areas",
+          navProjects: "Advisory",
+          navExperience: "Career & Education",
+          navSkills: "Skills",
+          navContact: "Contact",
+          navCta: "Book Advisory",
+
+          heroBadge: "PhD in Business Administration | Civil Aviation & Meteorology Authority (CAMA)",
+          heroTitle: 'Leading <span class="accent">Investment & Marketing</span> in Civil Aviation with Research Rigor',
+          heroSubtitle: "Over a quarter-century of field and executive leadership across air transport and civil aviation—bridging peer-reviewed Scopus research with executive execution to drive sustainable growth and institutional excellence.",
+          heroLocation: "Sana'a, Republic of Yemen",
+          heroAffil: "Sana'a University & Maastricht School of Management (MSM)",
+          heroBtnPrimary: "Request Executive Advisory",
+          heroBtnSecondary: "Explore Advisory Pillars",
+          portraitHint: "4:5 Executive Portrait Frame — Add image URL in PORTRAIT_SRC",
+          portraitName: "Dr. Ashraf Shenaif",
+          portraitTitle: "General Director of Marketing & Investment — CAMA",
+          floatingBadgeLabel: "Years of Experience in Aviation & Investment",
+
+          pillar1Title: "Civil Aviation & Investment Management",
+          pillar1Desc: "Structuring investment opportunities and revenue growth across civil aviation backed by rigorous feasibility studies.",
+          pillar2Title: "Institutional Sustainability & Strategy",
+          pillar2Desc: "Aligning competitive advantage and service quality frameworks with Sustainable Development Goals (SDGs).",
+          pillar3Title: "Scopus-Indexed Academic Research",
+          pillar3Desc: "Publishing peer-reviewed bilingual research in management sciences, aviation, and aerospace.",
+
+          kpi1Label: "Years in Air Transport & Civil Aviation",
+          kpi2Label: "Years Leading CAMA Marketing & Investment",
+          kpi3Label: "Graduate & Doctoral Academic Milestones",
+          kpi4Label: "Verified Executive & Advisory Skills",
+
+          focusEyebrow: "Executive Philosophy & Focus",
+          focusTitle: "A Delicate Balance Between Field Practice and Scientific Research Rigor",
+          focusSubtitle: "A career journey rooted in air transport that evolved strategically into civil aviation marketing, revenue growth, and investment management.",
+          aboutQuote: '"I believe that modern management is a delicate balance between practical field experience and the rigor of scientific research."',
+          aboutP1: "Over more than a quarter-century in the aviation sector, I have embarked on a rich professional journey that began in air transport and strategically expanded to cover marketing and investment management at the Civil Aviation and Meteorology Authority (CAMA).",
+          aboutP2: "As an academic holding a PhD in Business Administration, I dedicate my efforts to bridging competitive advantage and service quality with Sustainable Development Goals (SDGs). This passion has culminated in publishing specialized bilingual research in peer-reviewed scientific journals indexed in Scopus across management sciences, aviation, and aerospace.",
+
+          expertiseHeading: "Core Areas of Expertise",
+          expCore1Title: "Institutional Sustainability & Strategic Management",
+          expCore1Desc: "Designing governance and sustainability frameworks that tie institutional performance to competitive advantage and SDGs.",
+          expCore2Title: "Investment & Marketing Management in Civil Aviation",
+          expCore2Desc: "Driving non-aeronautical revenue growth, evaluating investment portfolios, and leading strategic exhibitions.",
+          expCore3Title: "Service Quality in High-Sensitivity Environments",
+          expCore3Desc: "Streamlining workflows and elevating service excellence under IATA standards and mission-critical operations.",
+
+          asymLeadBadge: "Academic & Research Pillar",
+          asymLeadTitle: "Bridging Aviation Economics with Peer-Reviewed Scopus Scholarship",
+          asymLeadDesc: "Combining senior civil aviation execution with analytical research methodologies in strategic management, competitiveness, and aerospace economics in both Arabic and English.",
+          asymLeadBtn: "Academic & Research Inquiry",
+          asym1Title: "Aviation Economics & Air Transport",
+          asym1Desc: "Deep sector mastery across air transport operations and IATA industry standards.",
+          asym2Title: "Feasibility Studies & Revenue Growth",
+          asym2Desc: "Business planning, corporate budgeting, and trend analysis for sustainable returns.",
+          asym3Title: "Operational Excellence & Workflows",
+          asym3Desc: "Optimizing work environments and leading cross-functional teams in sensitive sectors.",
+          asym4Title: "Exhibitions & Executive Training",
+          asym4Desc: "Managing corporate exhibitions, strategic events, executive presentations, and lecturing.",
+
+          servicesEyebrow: "Advisory & Consulting Practice",
+          servicesTitle: "Five Specialized Tracks Driving Sustainable Growth & Institutional Value",
+          servicesSubtitle: "Tailored executive advisory for aviation authorities, corporate leaders, investors, and academic institutions.",
+
+          svc1Tag: "Strategic Planning",
+          svc1Title: "Business Consulting & Institutional Excellence",
+          svc1Desc: "Crafting strategic plans, competitive analyses, and institutional sustainability models.",
+          svc2Tag: "Aviation Economics",
+          svc2Title: "Aviation Marketing & Revenue Growth",
+          svc2Desc: "Corporate marketing strategy, market research, and aviation revenue optimization.",
+          svc3Tag: "Investment Management",
+          svc3Title: "Feasibility Studies & Investment Advisory",
+          svc3Desc: "Evaluating investment prospects, corporate budgeting, and business data analytics.",
+          svc4Tag: "Service Quality",
+          svc4Title: "Quality in High-Sensitivity Operations",
+          svc4Desc: "Enhancing workflows and service benchmarks across airports and vital facilities.",
+          svc5Tag: "Training & Events",
+          svc5Title: "Executive Training & Exhibitions",
+          svc5Desc: "Delivering specialized lectures, event planning, and research advisory.",
+          viewDetails: "View Scope",
+
+          expEyebrow: "Executive Career & Credentials",
+          expTitle: "Senior Civil Aviation Leadership Backed by International Academic Rigor",
+          expSubtitle: "Progressive leadership within CAMA alongside continuous academic advancement from Accounting to Maastricht MM, MBA, and PhD.",
+
+          exp1Period: "Mar 2021 – Present (5 yrs 9 mos+)",
+          exp1Status: "Current Role",
+          exp1Role: "General Director of Marketing and Investment",
+          exp1Org: "Civil Aviation and Meteorology Authority (CAMA) · Full-time · Yemen",
+          exp1Desc: "Directing national civil aviation marketing and investment strategies, sustainability consulting, strategic partnerships, and cross-functional executive teams.",
+
+          exp2Period: "Nov 2012 – Mar 2021 (8 yrs 5 mos)",
+          exp2Role: "Marketing Director & Revenue Development",
+          exp2Org: "Civil Aviation and Meteorology Authority (CAMA) · Sana'a, Yemen",
+          exp2Desc: "Led revenue growth initiatives, market research, trend analysis, corporate exhibitions, IATA alignment, and workflow optimization.",
+
+          exp3Period: "Over a Quarter-Century (+25 Years)",
+          exp3Role: "Extended Leadership in Air Transport & Civil Aviation",
+          exp3Org: "Civil Aviation Sector · Republic of Yemen",
+          exp3Desc: "Grounded in air transport operations and evolved over decades into strategic planning, service quality, marketing, and investment governance.",
+
+          eduHeading: "Academic Degrees & Credentials",
+          edu1Degree: "PhD of Business Administration",
+          edu1School: "Sana'a University",
+          edu2Degree: "PhD Researcher — Center of Business Administration (Management & Operations)",
+          edu2School: "Sana'a University",
+          edu3Degree: "Master of Management (MM)",
+          edu3School: "Maastricht School of Management (MSM)",
+          edu4Degree: "Master of Business Administration (MBA)",
+          edu4School: "Sana'a University — Strategic Planning, Aviation Management, Sustainable Development",
+          edu5Degree: "Bachelor of Commerce, Accounting",
+          edu5School: "Sana'a University",
+
+          skillsEyebrow: "Capabilities & Competencies",
+          skillsTitle: "Integrated Executive, Investment & Aviation Skillset",
+          skillsSubtitle: "Competencies validated across CAMA executive leadership and graduate studies at Maastricht School of Management & Sana'a University.",
+          cap1: "Strategic Planning",
+          cap2: "Investment Management",
+          cap3: "Civil Aviation & IATA",
+          cap4: "Scientific Research",
+          cap5: "Sustainability Consulting",
+          cap6: "Exhibitions & Events",
+          tabAll: "All Skills",
+          tabStrategy: "Strategy & Investment",
+          tabAviation: "Aviation & Operations",
+          tabMarketing: "Marketing & Events",
+          tabResearch: "Sustainability & Research",
+
+          ctaHeading: 'Elevate Your Institutional Strategy with <span>Executive Advisory</span>',
+          ctaCheck1: "Strategic planning & corporate business plans",
+          ctaCheck2: "Feasibility studies & aviation investment",
+          ctaCheck3: "Executive training & specialized lecturing",
+          ctaCheck4: "Scopus & SDG academic collaboration",
+          ctaBtnModal: "Start Conversation",
+          ctaBtnLinkedin: "View LinkedIn Profile",
+
+          footerRole: "Strategic, Marketing & Investment Advisor",
+          footerBio: "PhD in Business Administration and General Director of Marketing & Investment at the Civil Aviation and Meteorology Authority (CAMA) — Sana'a, Yemen.",
+          footerLinksTitle: "Quick Links",
+          footerContactTitle: "Direct Contact Channels",
+          whatsappLabel: "Direct WhatsApp",
+          emailLabel: "Direct Email",
+          footerCopy: "© 2026 Dr. Ashraf Shenaif. All rights reserved.",
+          footerLocation: "Sana'a, Republic of Yemen · Civil Aviation & Advisory",
+
+          mobHome: "Home",
+          mobFocus: "Focus",
+          mobProjects: "Advisory",
+          mobExperience: "Career",
+          mobSkills: "Skills",
+          mobContact: "Contact",
+
+          detailCta: "Request Advisory on This Track",
+          modalTitle: "Direct Contact — Dr. Ashraf Shenaif",
+          inquiryTypeLabel: "Select inquiry type to pre-fill your message:",
+          inqStrategic: "Strategic & Investment Advisory",
+          inqAviation: "Aviation & Marketing Consulting",
+          inqTraining: "Executive Training & Lectures",
+          inqResearch: "Research & Academic Collaboration",
+          inqGeneral: "General Inquiry",
+          phName: "Full Name / Title",
+          phOrg: "Organization / Company",
+          sendWhatsapp: "Send via WhatsApp",
+          sendEmail: "Send via Email",
+          emailSubjectPrefix: "Executive Inquiry for Dr. Ashraf Shenaif:"
+        }
+      };
+
+      /* ----------------------------------------------------------------------
+         3. SERVICE / ADVISORY DETAIL MODAL DATA (100% VERIFIED SCOPE)
+         ---------------------------------------------------------------------- */
+      const SERVICE_DETAILS = {
+        svc1: {
+          inquiry: "strategic",
+          ar: {
+            tag: "01 · التخطيط الاستراتيجي والتميز المؤسسي",
+            title: "استشارات الأعمال والتميز الإداري والاستدامة",
+            desc: "تطوير الأطر الاستراتيجية للمؤسسات والشركات عبر تحليل التنافسية، صياغة خطط الأعمال، ودمج معايير الاستدامة المؤسسية وأهداف التنمية المستدامة (SDGs) لرفع الكفاءة والمرونة التشغيلية.",
+            items: [
+              "إعداد الخطط الاستراتيجية وخطط الأعمال الشاملة",
+              "تحليل التنافسية والبيانات المؤسسية لدعم القرار",
+              "استشارات الاستدامة والحوكمة المؤسسية",
+              "تطوير فرق العمل والقيادة متعددة التخصصات"
+            ]
+          },
+          en: {
+            tag: "01 · Strategic Planning & Excellence",
+            title: "Business Consulting & Institutional Sustainability",
+            desc: "Structuring executive strategies through competitive analysis, comprehensive business planning, and institutional sustainability frameworks aligned with the UN Sustainable Development Goals (SDGs).",
+            items: [
+              "Strategic planning and comprehensive business plans",
+              "Competitive and corporate data analytics",
+              "Institutional sustainability consulting (SDGs)",
+              "Cross-functional team development & strategic leadership"
+            ]
+          }
+        },
+        svc2: {
+          inquiry: "aviation",
+          ar: {
+            tag: "02 · اقتصاديات الطيران والتسويق",
+            title: "استشارات التسويق وتنمية الإيرادات في الطيران المدني",
+            desc: "الاستفادة من أكثر من ربع قرن من الخبرة في قطاع الطيران والنقل الجوي (CAMA) لتصميم استراتيجيات تسويق قطاعية، بحوث أسواق، وتطوير مصادر الإيرادات المؤسسية.",
+            items: [
+              "استراتيجيات التسويق المؤسسي وتنمية الإيرادات",
+              "بحوث الأسواق وتحليل التوجهات في قطاع الطيران",
+              "مواءمة العمليات التجارية مع معايير IATA",
+              "بناء الهوية التسويقية الرقمية وإدارة الحملات"
+            ]
+          },
+          en: {
+            tag: "02 · Aviation Economics & Marketing",
+            title: "Civil Aviation Marketing & Revenue Development",
+            desc: "Leveraging 25+ years in air transport and CAMA leadership to build sectoral marketing strategies, conduct market research, and expand sustainable revenue streams.",
+            items: [
+              "Corporate marketing strategies & revenue growth",
+              "Aviation market research & trend analysis",
+              "Commercial alignment with IATA frameworks",
+              "Digital & strategic marketing analytics"
+            ]
+          }
+        },
+        svc3: {
+          inquiry: "strategic",
+          ar: {
+            tag: "03 · إدارة الاستثمار ودراسات الجدوى",
+            title: "دراسات الجدوى الاقتصادية وإدارة المحافظ الاستثمارية",
+            desc: "تقييم الفرص الاستثمارية في قطاع الطيران والقطاعات الاقتصادية المرتبطة به عبر دراسات جدوى متكاملة، إعداد الميزانيات، وتحليل المخاطر والعوائد.",
+            items: [
+              "إعداد وتقييم دراسات الجدوى الاقتصادية والمالية",
+              "إدارة الاستثمارات وتطوير الشراكات الاستراتيجية",
+              "إعداد الميزانيات وتحليل البيانات المالية للأعمال",
+              "بناء استراتيجيات النمو والتوسع المستدام"
+            ]
+          },
+          en: {
+            tag: "03 · Investment Management & Feasibility",
+            title: "Feasibility Studies & Investment Advisory",
+            desc: "Evaluating capital prospects across civil aviation and corporate ventures through rigorous feasibility studies, corporate budgeting, and investment risk-return structuring.",
+            items: [
+              "Economic and financial feasibility studies",
+              "Investment portfolio management & partnerships",
+              "Corporate budgeting and business data analysis",
+              "Sustainable growth and expansion roadmaps"
+            ]
+          }
+        },
+        svc4: {
+          inquiry: "aviation",
+          ar: {
+            tag: "04 · جودة الخدمات والعمليات",
+            title: "تطوير جودة الخدمات في بيئات العمل عالية الحساسية",
+            desc: "إعادة هندسة إجراءات العمل وتحسين بيئة العمل الداخلية لرفع جودة الخدمات التشغيلية في المطارات والمنشآت الحيوية ذات المتطلبات التنظيمية الصارمة.",
+            items: [
+              "تقييم وتطوير مؤشرات جودة الخدمة المؤسسية",
+              "تحسين سير العمل وتقليل الاختناقات التشغيلية",
+              "مواءمة بيئة العمل مع قوانين العمل والتوظيف",
+              "تعزيز الجاهزية التشغيلية للفرق التخصصية"
+            ]
+          },
+          en: {
+            tag: "04 · Service Quality & Operations",
+            title: "Service Quality in High-Sensitivity Environments",
+            desc: "Re-engineering workflows and elevating workplace standards to achieve consistent service quality in airports and mission-critical regulated institutions.",
+            items: [
+              "Service quality benchmarking & enhancement",
+              "Workflow optimization & operational streamlining",
+              "Labor law & workplace governance alignment",
+              "Cross-functional operational readiness"
+            ]
+          }
+        },
+        svc5: {
+          inquiry: "training",
+          ar: {
+            tag: "05 · التدريب التنفيذي والمعارض والأبحاث",
+            title: "التدريب التخصصي، إدارة المعارض، والتعاون البحثي",
+            desc: "تقديم المحاضرات والبرامج التدريبية القيادية، إدارة وتنسيق المعارض والفعاليات الكبرى، إلى جانب الإشراف والتعاون في الأبحاث العلمية المحكمة (Scopus).",
+            items: [
+              "التدريب التنفيذي وتقديم المحاضرات والندوات",
+              "إدارة وتخطيط وتسويق المعارض والفعاليات",
+              "تصميم العروض التقديمية التنفيذية والتحدث أمام الجمهور",
+              "البحث العلمي والكتابة الأكاديمية باللغتين العربية والإنجليزية"
+            ]
+          },
+          en: {
+            tag: "05 · Training, Exhibitions & Research",
+            title: "Executive Training, Exhibitions & Academic Collaboration",
+            desc: "Delivering leadership training and lectures, orchestrating major exhibitions and corporate events, and collaborating on peer-reviewed bilingual Scopus research.",
+            items: [
+              "Executive training programs & university lecturing",
+              "Exhibition management, event planning & marketing",
+              "Executive presentation design & public speaking",
+              "Bilingual academic & scientific writing (Scopus)"
+            ]
+          }
+        }
+      };
+
+      /* ----------------------------------------------------------------------
+         4. VERIFIED SKILLS DATA (CATEGORIZED FROM LINKEDIN PROFILE)
+         ---------------------------------------------------------------------- */
+      const SKILLS_DATA = [
+        // Strategy & Investment
+        { cat: "strategy", ar: "التخطيط الاستراتيجي", en: "Strategic Planning" },
+        { cat: "strategy", ar: "التفكير الاستراتيجي", en: "Strategic Thinking" },
+        { cat: "strategy", ar: "القيادة الاستراتيجية", en: "Strategic Leadership" },
+        { cat: "strategy", ar: "استراتيجيات الأعمال", en: "Business Strategy" },
+        { cat: "strategy", ar: "استراتيجيات النمو", en: "Growth Strategies" },
+        { cat: "strategy", ar: "إدارة الاستثمار", en: "Investment Management" },
+        { cat: "strategy", ar: "الاستثمارات", en: "Investments" },
+        { cat: "strategy", ar: "دراسات الجدوى", en: "Feasibility Studies" },
+        { cat: "strategy", ar: "خطط الأعمال", en: "Business Plans" },
+        { cat: "strategy", ar: "تحليل التنافسية", en: "Competitive Analysis" },
+        { cat: "strategy", ar: "تحليل البيانات للأعمال", en: "Business Data Analysis" },
+        { cat: "strategy", ar: "بيانات الشركات", en: "Corporate Data" },
+        { cat: "strategy", ar: "إعداد الميزانية", en: "Budgeting" },
+        { cat: "strategy", ar: "إدارة المشروعات", en: "Project Management" },
+        { cat: "strategy", ar: "الاقتصاد", en: "Economics" },
+
+        // Aviation & Operations
+        { cat: "aviation", ar: "الطيران المدني", en: "Civil Aviation" },
+        { cat: "aviation", ar: "إدارة الطيران", en: "Aviation Management" },
+        { cat: "aviation", ar: "اتحاد النقل الجوي الدولي (IATA)", en: "IATA Standards" },
+        { cat: "aviation", ar: "جودة الخدمة", en: "Service Quality" },
+        { cat: "aviation", ar: "تحسين سير العمل", en: "Workflow Improvement" },
+        { cat: "aviation", ar: "بيئة العمل", en: "Work Environment" },
+        { cat: "aviation", ar: "قوانين العمل والتوظيف", en: "Labor & Employment Law" },
+        { cat: "aviation", ar: "قيادة فريق متعدد التخصصات", en: "Cross-Functional Leadership" },
+        { cat: "aviation", ar: "تطوير وبناء فرق العمل", en: "Team Building & Development" },
+        { cat: "aviation", ar: "إدارة الأعمال", en: "Business Administration" },
+
+        // Marketing & Events
+        { cat: "marketing", ar: "إدارة التسويق", en: "Marketing Management" },
+        { cat: "marketing", ar: "استراتيجيات التسويق", en: "Marketing Strategy" },
+        { cat: "marketing", ar: "تحليلات التسويق", en: "Marketing Analytics" },
+        { cat: "marketing", ar: "بحث وتحليل السوق", en: "Market Research & Analysis" },
+        { cat: "marketing", ar: "تحليل التوجهات", en: "Trend Analysis" },
+        { cat: "marketing", ar: "التسويق عبر وسائل التواصل", en: "Social Media Marketing" },
+        { cat: "marketing", ar: "التسويق عبر الإنترنت", en: "Online Marketing" },
+        { cat: "marketing", ar: "إدارة وتنظيم المعارض", en: "Exhibition Management" },
+        { cat: "marketing", ar: "تخطيط وتنسيق الفعاليات", en: "Event Planning & Coordination" },
+        { cat: "marketing", ar: "تسويق الفعاليات والمناسبات", en: "Event Marketing" },
+        { cat: "marketing", ar: "تصميم العروض التقديمية", en: "Presentation Design" },
+        { cat: "marketing", ar: "التحدث أمام الجمهور", en: "Public Speaking" },
+
+        // Research & Sustainability
+        { cat: "research", ar: "التنمية المستدامة", en: "Sustainable Development" },
+        { cat: "research", ar: "استشارات الاستدامة", en: "Sustainability Consulting" },
+        { cat: "research", ar: "الأبحاث العلمية (Scopus)", en: "Academic Research (Scopus)" },
+        { cat: "research", ar: "الكتابة العلمية والأكاديمية", en: "Scientific & Academic Writing" },
+        { cat: "research", ar: "الكتابة الإبداعية", en: "Creative Writing" },
+        { cat: "research", ar: "المهارات الكتابية", en: "Writing Skills" },
+        { cat: "research", ar: "محاضر", en: "Lecturer" }
+      ];
+
+      /* ----------------------------------------------------------------------
+         5. PREFORMATTED CONTACT TEMPLATES (BILINGUAL)
+         ---------------------------------------------------------------------- */
+      const INQUIRY_TEMPLATES = {
+        strategic: {
+          ar: "السلام عليكم د. أشرف شنيف،\nأود التواصل معكم لبحث طلب استشارة في مجال التخطيط الاستراتيجي أو دراسات الجدوى وإدارة الاستثمار لمؤسستنا.",
+          en: "Dear Dr. Ashraf Shenaif,\nI would like to reach out regarding strategic planning, feasibility studies, or investment advisory for our organization."
+        },
+        aviation: {
+          ar: "السلام عليكم د. أشرف شنيف،\nنتطلع للاستفادة من خبرتكم في قطاع الطيران المدني، التسويق المؤسسي، وتطوير جودة الخدمات.",
+          en: "Dear Dr. Ashraf Shenaif,\nWe would like to discuss consulting support in civil aviation marketing, revenue growth, or service quality."
+        },
+        training: {
+          ar: "السلام عليكم د. أشرف شنيف،\nنود التنسيق معكم لتقديم برنامج تدريبي تنفيذي أو محاضرة متخصصة لفريقنا / فعاليتنا القادمة.",
+          en: "Dear Dr. Ashraf Shenaif,\nWe would like to invite you to deliver an executive training workshop or specialized lecture for our upcoming program."
+        },
+        research: {
+          ar: "السلام عليكم د. أشرف شنيف،\nأود التواصل معكم بشأن تعاون بحثي أو أكاديمي في مجالات الإدارة الاستراتيجية، الاستدامة، أو اقتصاديات الطيران.",
+          en: "Dear Dr. Ashraf Shenaif,\nI am reaching out to explore an academic or research collaboration in strategic management, sustainability, or aviation economics."
+        },
+        general: {
+          ar: "السلام عليكم د. أشرف شنيف،\nأود التواصل معكم ومناقشة فرصة تعاون مهني.",
+          en: "Dear Dr. Ashraf Shenaif,\nI would like to connect and discuss a potential professional collaboration."
+        }
+      };
+
+      /* ----------------------------------------------------------------------
+         6. STATE & DOM REFERENCES
+         ---------------------------------------------------------------------- */
+      let currentLang = "ar";
+      let activeSkillFilter = "all";
+      let activeInquiry = "strategic";
+      let messageEditedManually = false;
+
+      const htmlEl = document.documentElement;
+      const siteHeader = document.getElementById("siteHeader");
+      const scrollProgress = document.getElementById("scrollProgress");
+      const langToggle = document.getElementById("langToggle");
+      const langToggleLabel = document.getElementById("langToggleLabel");
+      const skillsCloud = document.getElementById("skillsCloud");
+
+      const heroPortraitImg = document.getElementById("heroPortraitImg");
+      const portraitPlaceholder = document.getElementById("portraitPlaceholder");
+
+      const detailModal = document.getElementById("detailModal");
+      const contactModal = document.getElementById("contactModal");
+      const contactMessage = document.getElementById("contactMessage");
+      const senderName = document.getElementById("senderName");
+      const senderOrg = document.getElementById("senderOrg");
+      const sendWhatsappBtn = document.getElementById("sendWhatsappBtn");
+      const sendEmailBtn = document.getElementById("sendEmailBtn");
+
+      /* ----------------------------------------------------------------------
+         7. INITIALIZE CONTACT DISPLAY & PORTRAIT PLACEHOLDER
+         ---------------------------------------------------------------------- */
+      document.getElementById("footerWhatsappDisplay").textContent = CONTACT_CONFIG.whatsappDisplay;
+      document.getElementById("footerEmailDisplay").textContent = CONTACT_CONFIG.email;
+
+      if (CONTACT_CONFIG.portraitSrc && CONTACT_CONFIG.portraitSrc.trim() !== "") {
+        heroPortraitImg.src = CONTACT_CONFIG.portraitSrc;
+        heroPortraitImg.onload = () => portraitPlaceholder.classList.add("is-hidden");
+        heroPortraitImg.onerror = () => {
+          heroPortraitImg.setAttribute("src", "");
+          portraitPlaceholder.classList.remove("is-hidden");
+        };
+      }
+
+      /* ----------------------------------------------------------------------
+         8. LANGUAGE SWITCHER (AR <-> EN)
+         ---------------------------------------------------------------------- */
+      function applyLanguage(lang) {
+        currentLang = lang;
+        const dict = i18n[lang];
+        htmlEl.lang = lang;
+        htmlEl.dir = lang === "ar" ? "rtl" : "ltr";
+        document.title = dict.pageTitle;
+        langToggleLabel.textContent = dict.langToggle;
+
+        document.querySelectorAll("[data-i18n]").forEach((el) => {
+          const key = el.getAttribute("data-i18n");
+          if (dict[key] !== undefined) {
+            el.innerHTML = dict[key];
+          }
+        });
+
+        document.querySelectorAll("[data-i18n-placeholder]").forEach((el) => {
+          const key = el.getAttribute("data-i18n-placeholder");
+          if (dict[key] !== undefined) {
+            el.setAttribute("placeholder", dict[key]);
+          }
+        });
+
+        renderSkills();
+
+        if (!messageEditedManually) {
+          contactMessage.value = INQUIRY_TEMPLATES[activeInquiry][currentLang];
+        }
+        updateContactActionLinks();
+      }
+
+      langToggle.addEventListener("click", () => {
+        applyLanguage(currentLang === "ar" ? "en" : "ar");
+      });
+
+      /* ----------------------------------------------------------------------
+         9. SKILLS RENDERING & CATEGORY FILTERING
+         ---------------------------------------------------------------------- */
+      function renderSkills() {
+        skillsCloud.innerHTML = "";
+        SKILLS_DATA.forEach((skill) => {
+          const pill = document.createElement("span");
+          pill.className = "skill-pill";
+          if (activeSkillFilter !== "all" && skill.cat !== activeSkillFilter) {
+            pill.classList.add("is-hidden");
+          }
+          pill.textContent = skill[currentLang];
+          skillsCloud.appendChild(pill);
+        });
+      }
+
+      document.querySelectorAll("[data-skill-filter]").forEach((btn) => {
+        btn.addEventListener("click", () => {
+          activeSkillFilter = btn.getAttribute("data-skill-filter");
+          document.querySelectorAll("[data-skill-filter]").forEach((b) => b.classList.remove("active"));
+          btn.classList.add("active");
+          renderSkills();
+        });
+      });
+
+      /* ----------------------------------------------------------------------
+         10. MODALS (DETAIL MODAL + UNIFIED WHATSAPP / EMAIL MODAL)
+         ---------------------------------------------------------------------- */
+      function openModal(modalEl) {
+        modalEl.classList.add("is-open");
+        document.body.style.overflow = "hidden";
+      }
+
+      function closeModal(modalEl) {
+        modalEl.classList.remove("is-open");
+        if (!detailModal.classList.contains("is-open") && !contactModal.classList.contains("is-open")) {
+          document.body.style.overflow = "";
+        }
+      }
+
+      document.querySelectorAll("[data-close-modal]").forEach((btn) => {
+        btn.addEventListener("click", () => {
+          closeModal(document.getElementById(btn.getAttribute("data-close-modal")));
+        });
+      });
+
+      [detailModal, contactModal].forEach((overlay) => {
+        overlay.addEventListener("click", (e) => {
+          if (e.target === overlay) closeModal(overlay);
+        });
+      });
+
+      document.addEventListener("keydown", (e) => {
+        if (e.key === "Escape") {
+          closeModal(detailModal);
+          closeModal(contactModal);
+        }
+      });
+
+      // Open Advisory Detail Modal
+      let pendingDetailInquiry = "strategic";
+      document.querySelectorAll("[data-open-detail]").forEach((btn) => {
+        btn.addEventListener("click", () => {
+          const svcKey = btn.getAttribute("data-open-detail");
+          const svc = SERVICE_DETAILS[svcKey];
+          if (!svc) return;
+
+          pendingDetailInquiry = svc.inquiry;
+          const localized = svc[currentLang];
+          document.getElementById("detailModalTag").textContent = localized.tag;
+          document.getElementById("detailModalTitle").textContent = localized.title;
+          document.getElementById("detailModalDesc").textContent = localized.desc;
+
+          const listEl = document.getElementById("detailModalList");
+          listEl.innerHTML = "";
+          localized.items.forEach((item) => {
+            const li = document.createElement("li");
+            li.textContent = item;
+            listEl.appendChild(li);
+          });
+
+          openModal(detailModal);
+        });
+      });
+
+      document.getElementById("detailRequestBtn").addEventListener("click", () => {
+        closeModal(detailModal);
+        openContactWithInquiry(pendingDetailInquiry);
+      });
+
+      // Open Unified Contact Modal
+      function selectInquiryPill(type) {
+        activeInquiry = type || "strategic";
+        document.querySelectorAll("[data-inquiry]").forEach((pill) => {
+          pill.classList.toggle("active", pill.getAttribute("data-inquiry") === activeInquiry);
+        });
+        messageEditedManually = false;
+        contactMessage.value = INQUIRY_TEMPLATES[activeInquiry][currentLang];
+        updateContactActionLinks();
+      }
+
+      function openContactWithInquiry(type) {
+        selectInquiryPill(type || "strategic");
+        openModal(contactModal);
+      }
+
+      document.querySelectorAll("[data-open-contact]").forEach((trigger) => {
+        trigger.addEventListener("click", (e) => {
+          e.preventDefault();
+          const type = trigger.getAttribute("data-open-contact") || "strategic";
+          openContactWithInquiry(type);
+        });
+      });
+
+      document.querySelectorAll("[data-inquiry]").forEach((pill) => {
+        pill.addEventListener("click", () => {
+          selectInquiryPill(pill.getAttribute("data-inquiry"));
+        });
+      });
+
+      // Build WhatsApp + Email URLs dynamically
+      function buildFullMessage() {
+        const base = contactMessage.value.trim();
+        const name = senderName.value.trim();
+        const org = senderOrg.value.trim();
+        const footerLines = [];
+
+        if (name) {
+          footerLines.push((currentLang === "ar" ? "الاسم: " : "Name: ") + name);
+        }
+        if (org) {
+          footerLines.push((currentLang === "ar" ? "الجهة: " : "Organization: ") + org);
+        }
+
+        return footerLines.length ? `${base}\n\n${footerLines.join("\n")}` : base;
+      }
+
+      function updateContactActionLinks() {
+        const fullMsg = buildFullMessage();
+        const cleanPhone = CONTACT_CONFIG.whatsappNumber.replace(/\D/g, "");
+        sendWhatsappBtn.href = `https://wa.me/${cleanPhone}?text=${encodeURIComponent(fullMsg)}`;
+
+        const activePillEl = document.querySelector(`[data-inquiry="${activeInquiry}"]`);
+        const inquiryTitle = activePillEl ? activePillEl.textContent.trim() : "";
+        const subject = `${i18n[currentLang].emailSubjectPrefix} ${inquiryTitle}`;
+        sendEmailBtn.href = `mailto:${CONTACT_CONFIG.email}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(fullMsg)}`;
+      }
+
+      contactMessage.addEventListener("input", () => {
+        messageEditedManually = true;
+        updateContactActionLinks();
+      });
+      senderName.addEventListener("input", updateContactActionLinks);
+      senderOrg.addEventListener("input", updateContactActionLinks);
+
+      /* ----------------------------------------------------------------------
+         11. MOBILE APP-STYLE PAGED NAVIGATION (<= 860px) + DESKTOP SCROLL
+         ---------------------------------------------------------------------- */
+      const mobileNavButtons = document.querySelectorAll("[data-mobile-page]");
+      const pageNodes = document.querySelectorAll("[data-page]");
+
+      function activateMobilePage(pageId) {
+        pageNodes.forEach((node) => {
+          node.classList.toggle("mobile-page-active", node.getAttribute("data-page") === pageId);
+        });
+        mobileNavButtons.forEach((btn) => {
+          btn.classList.toggle("active", btn.getAttribute("data-mobile-page") === pageId);
+        });
+        window.scrollTo({ top: 0, behavior: "instant" });
+      }
+
+      mobileNavButtons.forEach((btn) => {
+        btn.addEventListener("click", () => {
+          activateMobilePage(btn.getAttribute("data-mobile-page"));
+        });
+      });
+
+      document.querySelectorAll("[data-page-target]").forEach((link) => {
+        link.addEventListener("click", (e) => {
+          const targetPage = link.getAttribute("data-page-target");
+          if (window.innerWidth <= 860 && targetPage) {
+            e.preventDefault();
+            activateMobilePage(targetPage);
+          }
+        });
+      });
+
+      /* ----------------------------------------------------------------------
+         12. SCROLL EFFECTS, ACTIVE NAV HIGHLIGHT, REVEALS & COUNTERS
+         ---------------------------------------------------------------------- */
+      window.addEventListener("scroll", () => {
+        const scrollTop = window.scrollY;
+        const docHeight = document.documentElement.scrollHeight - window.innerHeight;
+        const progress = docHeight > 0 ? (scrollTop / docHeight) * 100 : 0;
+        scrollProgress.style.width = `${progress}%`;
+        siteHeader.classList.toggle("scrolled", scrollTop > 30);
+      }, { passive: true });
+
+      // Reveal Animations
+      if ("IntersectionObserver" in window) {
+        const revealObserver = new IntersectionObserver((entries, observer) => {
+          entries.forEach((entry) => {
+            if (entry.isIntersecting) {
+              entry.target.classList.add("is-visible");
+              observer.unobserve(entry.target);
+            }
+          });
+        }, { threshold: 0.12 });
+
+        document.querySelectorAll(".reveal").forEach((el) => revealObserver.observe(el));
+
+        // Active Desktop Section Highlighting
+        const sectionObserver = new IntersectionObserver((entries) => {
+          if (window.innerWidth <= 860) return;
+          entries.forEach((entry) => {
+            if (entry.isIntersecting) {
+              const id = entry.target.getAttribute("id");
+              document.querySelectorAll(".nav-link").forEach((nav) => {
+                nav.classList.toggle("active", nav.getAttribute("href") === `#${id}`);
+              });
+            }
+          });
+        }, { rootMargin: "-35% 0px -55% 0px" });
+
+        document.querySelectorAll("main > section[id]").forEach((sec) => sectionObserver.observe(sec));
+
+        // Subtle KPI Counter Animation
+        const counterObserver = new IntersectionObserver((entries, observer) => {
+          entries.forEach((entry) => {
+            if (!entry.isIntersecting) return;
+            const el = entry.target;
+            const target = parseInt(el.getAttribute("data-counter"), 10);
+            const prefix = el.getAttribute("data-prefix") || "";
+            const suffix = el.getAttribute("data-suffix") || "";
+            const duration = 900;
+            const startTime = performance.now();
+
+            function tick(now) {
+              const elapsed = Math.min((now - startTime) / duration, 1);
+              const eased = 1 - Math.pow(1 - elapsed, 3);
+              const val = Math.round(target * eased);
+              el.textContent = `${prefix}${val}${suffix}`;
+              if (elapsed < 1) requestAnimationFrame(tick);
+            }
+            requestAnimationFrame(tick);
+            observer.unobserve(el);
+          });
+        }, { threshold: 0.4 });
+
+        document.querySelectorAll("[data-counter]").forEach((el) => counterObserver.observe(el));
+      } else {
+        document.querySelectorAll(".reveal").forEach((el) => el.classList.add("is-visible"));
+      }
+
+      // Initialize default Arabic state & initial contact message
+      applyLanguage("ar");
+      selectInquiryPill("strategic");
+    })();
+  </script>
+</body>
+</html>
